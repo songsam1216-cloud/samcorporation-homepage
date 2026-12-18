@@ -95,6 +95,7 @@ body.menu-open .hamburger span:nth-child(3){transform:translateY(-7px) rotate(-4
 /* ===== Hero ===== */
 .hero{position:relative;min-height:min(100svh,980px);display:flex;align-items:flex-end;padding-top:calc(var(--header-h) + 38px);overflow:hidden;background:var(--navy-950);color:#fff;isolation:isolate}
 .hero-bg{position:absolute;inset:0;background:url('assets/hero-vessel.jpg') center/cover no-repeat;transform-origin:62% 50%;animation:heroZoom 16s ease-out both;z-index:-3}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 50%;z-index:-3;pointer-events:none}
 .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,13,27,.96) 0%,rgba(5,16,33,.88) 28%,rgba(7,20,40,.56) 56%,rgba(7,20,40,.12) 100%);z-index:-2}
 .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,14,28,.55) 0%,rgba(5,14,28,0) 26%,rgba(5,14,28,0) 62%,rgba(5,14,28,.9) 100%);z-index:-2}
 @keyframes heroZoom{from{transform:scale(1.08)}to{transform:scale(1)}}
@@ -268,6 +269,7 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
 .rec:hover{background:rgba(90,163,223,.06);padding-left:14px}
 .rec-year{font-family:var(--display);font-weight:400;font-size:34px;line-height:1.1;color:var(--steel-300);letter-spacing:.02em}
 .rec-body h3{font-size:clamp(17px,1.5vw,20px);font-weight:700;line-height:1.45;letter-spacing:-.01em;color:#fff;margin-bottom:10px}
+.rec-sub{color:var(--steel-300);font-weight:600}
 .rec-meta{display:flex;flex-wrap:wrap;gap:8px}
 .tag{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:12.5px;font-weight:600;background:rgba(90,163,223,.15);color:#cfe6fa;border:1px solid rgba(90,163,223,.28)}
 .tag.tone{background:rgba(255,255,255,.05);color:rgba(235,244,255,.78);border-color:rgba(255,255,255,.14)}
@@ -441,6 +443,7 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
   .topbar{display:none}
   .hero{padding-top:var(--header-h);min-height:min(100svh,860px)}
   .hero-bg{background-position:74% 50%}
+  .hero-video{object-position:74% 50%}
   .hero::before{background:linear-gradient(180deg,rgba(4,13,27,.72) 0%,rgba(5,16,33,.66) 40%,rgba(5,16,33,.86) 78%,rgba(5,14,28,.96) 100%)}
   .hero-copy{padding:26px 0 34px}
   .hero h1{font-size:clamp(34px,9.4vw,46px);margin:18px 0 18px}
@@ -506,6 +509,8 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
   .reveal{opacity:1;transform:none}
+  .hero-video{display:none}
+  .hero-bg{animation:none}
 }
 </style>
 </head>
@@ -601,6 +606,9 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
 <!-- ===== HERO ===== -->
 <section class="hero" aria-label="히어로">
   <div class="hero-bg" role="img" aria-label="해상에서 항해하는 경비함정"></div>
+  <video class="hero-video" autoplay loop muted playsinline preload="auto" poster="assets/hero-vessel.jpg" aria-hidden="true" tabindex="-1">
+    <source src="assets/hero-vessel-bg.mp4" type="video/mp4">
+  </video>
   <div class="hero-inner">
     <div class="wrap">
       <div class="hero-copy">
@@ -624,8 +632,8 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
             <span class="stat-label">SAM CORPORATION<br>사업 재편</span>
           </div>
           <div class="stat">
-            <span class="stat-num"><span data-count="7">7</span><small>건</small></span>
-            <span class="stat-label">신조선 주요 납품 실적<br>2015 – 2018</span>
+            <span class="stat-num"><span data-count="20">20</span><small>건</small></span>
+            <span class="stat-label">신조선 주요 납품 실적<br>2015 – 2026</span>
           </div>
           <div class="stat">
             <span class="stat-num stat-word">AGENT</span>
@@ -677,7 +685,7 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
         <div class="mini-timeline">
           <div class="mt"><span class="mt-year">1998</span><span>삼육엔지니어링 설립<em>선박 디젤엔진 수리 · 엔진 부속품 공급</em></span></div>
           <div class="mt"><span class="mt-year">2014</span><span>SAM CORPORATION 사업 재편<em>특수선 함수품 · 선용품 공급</em></span></div>
-          <div class="mt"><span class="mt-year">2015–2018</span><span>신조선 함수품 납품<em>STX조선해양 · 방위사업청 · 1함대 사령부</em></span></div>
+          <div class="mt"><span class="mt-year">2015–2026</span><span>신조선 함수품 납품<em>해경 · 해군 함정, 연구선 등 20건</em></span></div>
         </div>
       </div>
     </div>
@@ -931,61 +939,152 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
         <div class="sec-head">
           <span class="kicker"><span class="num">05</span>TRACK RECORD</span>
           <h2>신조선 <em>주요 실적</em></h2>
-          <p>2015년부터 2018년까지 공개된 신조선 함수품 공급 실적입니다. 해양경비안전본부 함정에서 대한민국 해군 함정, 연구선까지 납품 범위를 넓혀 왔습니다.</p>
+          <p>2015년부터 2026년까지의 신조선 함수품 공급 실적 20건입니다. 해양경비안전본부 함정에서 대한민국 해군 함정, 연구선, 잠수함까지 납품 범위를 넓혀 왔습니다.</p>
         </div>
         <div class="rec-summary">
-          <div><strong>07</strong><span>신조선 주요 실적</span></div>
-          <div><strong>2015–18</strong><span>납품 기간</span></div>
+          <div><strong>20</strong><span>신조선 주요 실적</span></div>
+          <div><strong>2015–2026</strong><span>납품 기간</span></div>
         </div>
       </div>
       <div class="record-list reveal d1">
         <article class="rec">
           <span class="rec-year">2015.05</span>
           <div class="rec-body">
-            <h3>해양경비안전본부 1005함 <span style="color:var(--steel-300);font-weight:600">(1000t)</span></h3>
-            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">특수선 함수품</span></div>
+            <h3>해양경비안전본부 1005함 <span class="rec-sub">(1000t)</span></h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
           </div>
         </article>
         <article class="rec">
           <span class="rec-year">2015.11</span>
           <div class="rec-body">
-            <h3>해양경비안전본부 3013함 <span style="color:var(--steel-300);font-weight:600">(3000t)</span></h3>
-            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">특수선 함수품</span></div>
+            <h3>해양경비안전본부 3013함 <span class="rec-sub">(3000t)</span></h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
           </div>
         </article>
         <article class="rec">
           <span class="rec-year">2015.12</span>
           <div class="rec-body">
-            <h3>해양경비안전본부 3015함 <span style="color:var(--steel-300);font-weight:600">(3000t)</span></h3>
-            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">특수선 함수품</span></div>
+            <h3>해양경비안전본부 3015함 <span class="rec-sub">(3000t)</span></h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
           </div>
         </article>
         <article class="rec">
           <span class="rec-year">2016.05</span>
           <div class="rec-body">
-            <h3>한국해양과학기술원 이사부호 <span style="color:var(--steel-300);font-weight:600">(5000t)</span></h3>
-            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">연구선</span></div>
+            <h3>한국해양과학기술원 이사부호 <span class="rec-sub">(5000t)</span></h3>
+            <div class="rec-meta"><span class="tag tone">연구선</span></div>
           </div>
         </article>
         <article class="rec">
           <span class="rec-year">2016.11</span>
           <div class="rec-body">
-            <h3>대한민국해군 FFX BATCH-6 <span style="color:var(--steel-300);font-weight:600">(2300t)</span></h3>
-            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">해군 함정</span></div>
+            <h3>대한민국해군 FFX BATCH-6 <span class="rec-sub">(2300t)</span></h3>
+            <div class="rec-meta"><span class="tag tone">해군 함정</span></div>
           </div>
         </article>
         <article class="rec">
           <span class="rec-year">2017.12</span>
           <div class="rec-body">
             <h3>대한민국해군 검독수리-A17번함</h3>
-            <div class="rec-meta"><span class="tag">매출처 · 방위사업청</span><span class="tag tone">해군 함정</span></div>
+            <div class="rec-meta"><span class="tag tone">해군 함정</span></div>
           </div>
         </article>
         <article class="rec">
           <span class="rec-year">2018.08</span>
           <div class="rec-body">
             <h3>대한민국해군 방수훈련장비 및 소모품</h3>
-            <div class="rec-meta"><span class="tag">매출처 · 1함대 사령부</span><span class="tag tone">훈련장비 · 소모품</span></div>
+            <div class="rec-meta"><span class="tag tone">훈련장비 · 소모품</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2019.11</span>
+          <div class="rec-body">
+            <h3>해양경찰청 특수기동정 초도함수품 <span class="rec-sub">(2척)</span></h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2020.01</span>
+          <div class="rec-body">
+            <h3>차기상륙함 4번함 함수품</h3>
+            <div class="rec-meta"><span class="tag tone">해군 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2021.06</span>
+          <div class="rec-body">
+            <h3>소해함 4번함</h3>
+            <div class="rec-meta"><span class="tag tone">해군 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2021.12</span>
+          <div class="rec-body">
+            <h3>소해함 5번함</h3>
+            <div class="rec-meta"><span class="tag tone">해군 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2022.02</span>
+          <div class="rec-body">
+            <h3>해경 200톤 PP1,2호정</h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2022.06</span>
+          <div class="rec-body">
+            <h3>해경 200톤 W/J 1,2호정</h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2022.08</span>
+          <div class="rec-body">
+            <h3>소해함 6번함</h3>
+            <div class="rec-meta"><span class="tag tone">해군 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2023.02</span>
+          <div class="rec-body">
+            <h3>차기상륙함 5~8번</h3>
+            <div class="rec-meta"><span class="tag tone">해군 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2024.02</span>
+          <div class="rec-body">
+            <h3>해양경찰 200톤 11척</h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2024.06</span>
+          <div class="rec-body">
+            <h3>H7721 잠수함 잠수장비 및 의료비품</h3>
+            <div class="rec-meta"><span class="tag tone">잠수함</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2025.01</span>
+          <div class="rec-body">
+            <h3>해양경찰 500톤 LSA/FFA</h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2025.11</span>
+          <div class="rec-body">
+            <h3>해양경찰 3000톤 함수품 및 LSA/FFA</h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2026</span>
+          <div class="rec-body">
+            <h3>해양경찰 200톤 4척 함수품 및 LSA</h3>
+            <div class="rec-meta"><span class="tag tone">해경 함정</span></div>
           </div>
         </article>
       </div>
@@ -1318,6 +1417,24 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
   var nav = doc.getElementById('siteNav');
   var toTop = doc.getElementById('toTop');
   var isMobile = function(){ return window.matchMedia('(max-width:1024px)').matches; };
+
+  /* hero background video */
+  var heroVideo = doc.querySelector('.hero-video');
+  if(heroVideo){
+    var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reducedMotion){
+      heroVideo.removeAttribute('autoplay');
+      heroVideo.pause();
+      heroVideo.style.display = 'none';
+    } else {
+      var playHero = function(){
+        var pr = heroVideo.play();
+        if(pr && pr.catch){ pr.catch(function(){}); }
+      };
+      playHero();
+      doc.addEventListener('visibilitychange', function(){ if(!doc.hidden && heroVideo.paused) playHero(); });
+    }
+  }
 
   /* header / back to top */
   function onScroll(){

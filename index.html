@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A192F">
+<title>SAM CORPORATION | 특수선 함수품 · 선용품 · 선박기자재 · 선박엔진부품</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A192F'/%3E%3Cpath d='M12 40c6-7 12-7 18 0s12 7 18 0M12 28c6-7 12-7 18 0s12 7 18 0' fill='none' stroke='%235aa3df' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="description" content="SAM CORPORATION은 1998년 삼육엔지니어링에서 출발한 특수선 함수품·선용품·선박기자재·선박엔진부품 공급 전문기업입니다. 부산광역시 사하구 장림로 78-9.">
+<style>
+/* ===== Base ===== */
+:root{
+  --navy-950:#050e1c;
+  --navy-900:#0A192F;
+  --navy-800:#0d213d;
+  --navy-700:#12325a;
+  --steel-600:#1e5f9e;
+  --steel-500:#2f7fc4;
+  --steel-400:#5aa3df;
+  --steel-300:#8cc3f0;
+  --sky:#c9e4fa;
+  --paper:#f2f6fb;
+  --paper-2:#e8f0f8;
+  --line:#d7e2ef;
+  --ink:#0e1c30;
+  --muted:#586a80;
+  --white:#ffffff;
+  --radius-lg:24px;
+  --radius:16px;
+  --radius-sm:10px;
+  --shadow:0 24px 60px -24px rgba(10,25,47,.35);
+  --font:'Pretendard','Pretendard Variable','Noto Sans CJK KR','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic','Liberation Sans',sans-serif;
+  --display:'Do Hyeon','Pretendard','Noto Sans CJK KR',sans-serif;
+  --header-h:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--navy-900);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-x:hidden}
+h1,h2,h3,h4,p,figure,blockquote,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font-family:inherit}
+button{cursor:pointer}
+::selection{background:var(--steel-400);color:#fff}
+:focus-visible{outline:2px solid var(--steel-400);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--navy-900);padding:10px 16px;z-index:999;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+.wrap{width:min(1280px,100% - clamp(36px,7vw,96px));margin-inline:auto}
+.ico{width:1em;height:1em;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== Header ===== */
+.site-header{position:fixed;inset:0 0 auto 0;z-index:150;color:#fff}
+.topbar{height:38px;background:rgba(4,12,24,.62);border-bottom:1px solid rgba(255,255,255,.08);font-size:12.5px;letter-spacing:.02em;overflow:hidden;transition:height .35s ease,opacity .3s ease;backdrop-filter:blur(8px)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:38px;gap:16px}
+.topbar .tb-left{display:flex;align-items:center;gap:10px;color:rgba(226,239,252,.78);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar .tb-dot{width:5px;height:5px;border-radius:50%;background:var(--steel-400);flex:none}
+.topbar .tb-right{display:flex;gap:20px;align-items:center;color:rgba(226,239,252,.85);white-space:nowrap}
+.topbar a:hover{color:#fff}
+.navbar{background:linear-gradient(180deg,rgba(10,25,47,.78),rgba(10,25,47,.18));border-bottom:1px solid rgba(255,255,255,.1);transition:background .35s ease,box-shadow .35s ease,backdrop-filter .35s;backdrop-filter:blur(6px)}
+.site-header.is-scrolled .topbar{height:0;opacity:0;border-bottom-color:transparent}
+.site-header.is-scrolled .navbar{background:rgba(8,22,42,.96);box-shadow:0 12px 40px rgba(0,0,0,.38)}
+.navbar .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--header-h);gap:20px;transition:height .3s}
+.site-header.is-scrolled .navbar .wrap{height:66px}
+.brand{display:flex;align-items:center;gap:12px;flex:none}
+.brand img{height:44px;width:auto;transition:height .3s}
+.site-header.is-scrolled .brand img{height:38px}
+.brand .brand-sub{display:flex;flex-direction:column;line-height:1.25;border-left:1px solid rgba(255,255,255,.22);padding-left:12px}
+.brand .brand-sub strong{font-size:13px;letter-spacing:.14em;font-weight:700}
+.brand .brand-sub span{font-size:10.5px;letter-spacing:.08em;color:rgba(201,228,250,.62)}
+.nav{display:flex;align-items:center;gap:8px}
+.nav-list{display:flex;align-items:center;gap:2px}
+.nav-list>li{position:relative}
+.nav-link{display:inline-flex;align-items:center;gap:5px;padding:10px 17px;font-size:16px;font-weight:600;letter-spacing:-.01em;color:rgba(240,247,255,.88);background:none;border:0;border-radius:8px;transition:color .25s,background .25s;white-space:nowrap}
+.nav-link .chev{width:12px;height:12px;opacity:.65;transition:transform .25s}
+.nav-link:hover,.nav-link.active{color:#fff}
+.nav-list>li>.nav-link::after{content:'';position:absolute;left:17px;right:17px;bottom:2px;height:2px;background:var(--steel-400);border-radius:2px;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav-list>li>.nav-link:hover::after,.nav-list>li>.nav-link.active::after{transform:scaleX(1)}
+.drop{position:absolute;top:calc(100% + 8px);left:0;min-width:236px;padding:10px;background:rgba(8,22,43,.98);border:1px solid rgba(255,255,255,.1);border-radius:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s}
+.nav-list>li:hover>.drop,.nav-list>li:focus-within>.drop,.nav-list>li.open>.drop{opacity:1;visibility:visible;transform:translateY(0)}
+.drop::before{content:'';position:absolute;left:0;right:0;top:-10px;height:10px}
+.drop a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:rgba(232,243,255,.82);transition:background .2s,color .2s}
+.drop a small{font-size:11px;color:rgba(140,195,240,.6);letter-spacing:.06em}
+.drop a:hover{background:rgba(90,163,223,.16);color:#fff}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.32);font-size:14px;font-weight:700;color:#fff;background:rgba(255,255,255,.04);transition:.25s;white-space:nowrap;margin-left:10px}
+.nav-cta:hover{background:var(--steel-500);border-color:var(--steel-500);box-shadow:0 12px 26px -12px rgba(47,127,196,.9)}
+.hamburger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);align-items:center;justify-content:center;flex-direction:column;gap:5px;z-index:130}
+.hamburger span{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:.3s}
+body.menu-open .hamburger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.menu-open .hamburger span:nth-child(2){opacity:0}
+body.menu-open .hamburger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-mobile-foot{display:none}
+
+/* ===== Hero ===== */
+.hero{position:relative;min-height:min(100svh,980px);display:flex;align-items:flex-end;padding-top:calc(var(--header-h) + 38px);overflow:hidden;background:var(--navy-950);color:#fff;isolation:isolate}
+.hero-bg{position:absolute;inset:0;background:url('assets/hero-vessel.jpg') center/cover no-repeat;transform-origin:62% 50%;animation:heroZoom 16s ease-out both;z-index:-3}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,13,27,.96) 0%,rgba(5,16,33,.88) 28%,rgba(7,20,40,.56) 56%,rgba(7,20,40,.12) 100%);z-index:-2}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,14,28,.55) 0%,rgba(5,14,28,0) 26%,rgba(5,14,28,0) 62%,rgba(5,14,28,.9) 100%);z-index:-2}
+@keyframes heroZoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero-inner{position:relative;width:100%;padding-top:40px}
+.hero-copy{max-width:760px;padding:clamp(28px,6vh,72px) 0 clamp(36px,7vh,72px)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--steel-300)}
+.eyebrow::before{content:'';width:36px;height:1px;background:var(--steel-400)}
+.hero h1{font-size:clamp(38px,5.6vw,76px);font-weight:800;line-height:1.13;letter-spacing:-.035em;margin:22px 0 26px;text-shadow:0 10px 40px rgba(0,0,0,.35)}
+.hero h1 .accent{background:linear-gradient(100deg,#bfe1fb 0%,#5aa3df 60%,#8cc3f0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{font-size:clamp(15.5px,1.3vw,19px);line-height:1.8;color:rgba(226,239,252,.84);max-width:580px;font-weight:400}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:38px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:999px;font-size:15.5px;font-weight:700;letter-spacing:-.01em;transition:transform .25s,box-shadow .25s,background .25s,color .25s,border-color .25s;border:1px solid transparent;white-space:nowrap}
+.btn .ico{width:17px;height:17px;transition:transform .25s}
+.btn:hover .ico{transform:translateX(4px)}
+.btn-primary{background:linear-gradient(135deg,var(--steel-500),#1c5f9e);color:#fff;box-shadow:0 18px 36px -16px rgba(47,127,196,.85)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 24px 44px -16px rgba(47,127,196,.95)}
+.btn-ghost{border-color:rgba(255,255,255,.34);color:#fff;background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:#fff;color:var(--navy-900);border-color:#fff;transform:translateY(-2px)}
+.btn-dark{background:var(--navy-900);color:#fff}
+.btn-dark:hover{background:var(--navy-700);transform:translateY(-2px)}
+.btn-line{border-color:var(--line);color:var(--navy-900);background:#fff}
+.btn-line:hover{border-color:var(--steel-500);color:var(--steel-600);transform:translateY(-2px)}
+.btn-sm{padding:11px 20px;font-size:14px}
+.hero-tag{position:absolute;right:8px;bottom:190px;writing-mode:vertical-rl;font-size:11.5px;letter-spacing:.42em;color:rgba(255,255,255,.42);display:flex;align-items:center;gap:14px}
+.hero-tag::after{content:'';width:1px;height:56px;background:rgba(255,255,255,.3)}
+.hero-stats{position:relative;border-top:1px solid rgba(255,255,255,.16);background:linear-gradient(180deg,rgba(5,14,28,.28),rgba(5,14,28,.72));backdrop-filter:blur(8px)}
+.hero-stats-inner{display:grid;grid-template-columns:repeat(4,1fr)}
+.hero-stats .stat{padding:26px 28px 28px;border-left:1px solid rgba(255,255,255,.12);min-width:0}
+.hero-stats .stat:first-child{border-left:0;padding-left:0}
+.stat-num{font-family:var(--display);font-weight:400;font-size:clamp(30px,3.1vw,46px);line-height:1.05;color:#fff;letter-spacing:.01em;display:flex;align-items:baseline;gap:4px}
+.stat-num small{font-family:var(--font);font-size:14px;font-weight:700;color:var(--steel-300);letter-spacing:0}
+.stat-num.stat-word{font-size:clamp(27px,2.5vw,38px);letter-spacing:.06em;color:var(--steel-300)}
+.stat-label{margin-top:9px;font-size:13px;line-height:1.55;color:rgba(221,235,250,.72)}
+
+/* ===== Section shell ===== */
+section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px}
+.light{background:#fff;color:var(--ink)}
+.paper{background:linear-gradient(180deg,#f6f9fc 0%,#edf3f9 100%);color:var(--ink)}
+.dark{background:var(--navy-900);color:#fff}
+.sec-head{max-width:780px;margin-bottom:clamp(40px,5vw,64px)}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--steel-600)}
+.dark .kicker{color:var(--steel-300)}
+.kicker .num{font-family:var(--display);font-size:16px;letter-spacing:.04em;color:var(--steel-500)}
+.dark .kicker .num{color:var(--steel-400)}
+.kicker::after{content:'';width:44px;height:1px;background:currentColor;opacity:.5}
+.sec-head h2{font-size:clamp(30px,3.9vw,48px);line-height:1.22;letter-spacing:-.03em;font-weight:800;margin:18px 0 18px}
+.sec-head p{font-size:clamp(15.5px,1.25vw,17.5px);line-height:1.82;color:var(--muted)}
+.dark .sec-head p{color:rgba(221,235,250,.74)}
+.sec-head h2 em{font-style:normal;color:var(--steel-600)}
+.dark .sec-head h2 em{color:var(--steel-300)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
+
+/* ===== Company ===== */
+.company-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:clamp(34px,5vw,76px);align-items:center}
+.company-visual{position:relative;padding-bottom:36px}
+.company-photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/3.4;background:#0d213d;box-shadow:var(--shadow)}
+.company-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,47,0) 50%,rgba(10,25,47,.55) 100%)}
+.company-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.company-visual:hover .company-photo img{transform:scale(1.045)}
+.company-visual::before{content:'';position:absolute;right:-18px;top:-18px;width:44%;height:52%;border:1px solid rgba(47,127,196,.28);border-radius:26px;z-index:-1}
+.company-badge{position:absolute;left:24px;bottom:0;display:flex;align-items:center;gap:16px;background:var(--navy-900);color:#fff;padding:18px 24px;border-radius:18px;box-shadow:0 24px 50px -18px rgba(10,25,47,.55);border:1px solid rgba(255,255,255,.08)}
+.company-badge .cb-num{font-family:var(--display);font-size:38px;line-height:1;color:var(--steel-300);padding-right:16px;border-right:1px solid rgba(255,255,255,.16)}
+.company-badge span:last-child{font-size:12.5px;line-height:1.55;color:rgba(226,239,252,.82)}
+.company-body .lead{font-size:clamp(19px,1.75vw,24px);line-height:1.55;font-weight:700;color:var(--navy-900);letter-spacing:-.02em;margin-bottom:20px}
+.company-body p{font-size:15.5px;line-height:1.85;color:#3e5169;margin-bottom:14px}
+.company-body strong{color:var(--navy-900);font-weight:700}
+.company-points{display:grid;gap:12px;margin:26px 0 30px}
+.point{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fbfdff;transition:.3s}
+.point:hover{border-color:#b9d3ec;box-shadow:0 16px 36px -26px rgba(10,25,47,.4);transform:translateX(4px)}
+.pt-ico{width:38px;height:38px;border-radius:11px;background:var(--paper-2);color:var(--steel-600);display:grid;place-items:center;flex:none}
+.pt-ico .ico{width:19px;height:19px}
+.point strong{display:block;font-size:15px;font-weight:700;color:var(--navy-900);margin-bottom:2px}
+.point span{font-size:13.5px;color:var(--muted);line-height:1.6}
+.mini-timeline{display:grid;gap:0;border-top:1px solid var(--line)}
+.mt{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.mt-year{font-family:var(--display);font-size:20px;color:var(--steel-600);letter-spacing:.02em}
+.mt span:last-child{font-size:14.5px;font-weight:700;color:var(--navy-900)}
+.mt em{display:block;font-style:normal;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:2px}
+
+/* CEO card */
+.ceo-card{margin-top:clamp(44px,5vw,72px);background:linear-gradient(135deg,#f4f8fc,#eaf1f9);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:250px 1fr;gap:clamp(24px,3vw,44px);align-items:center;position:relative;overflow:hidden}
+.ceo-card::before{content:'“';position:absolute;right:26px;top:-10px;font-family:Georgia,serif;font-size:190px;line-height:1;color:rgba(47,127,196,.09);pointer-events:none}
+.ceo-photo{border-radius:18px;overflow:hidden;aspect-ratio:1/1;background:#fff;border:1px solid var(--line)}
+.ceo-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.ceo-body blockquote{font-size:clamp(17px,1.7vw,22px);line-height:1.68;font-weight:700;color:var(--navy-900);letter-spacing:-.02em}
+.ceo-body p{font-size:14.5px;line-height:1.8;color:#4a5d74;margin-top:12px}
+.ceo-sign{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:14px;color:var(--muted)}
+.ceo-sign strong{font-size:16px;color:var(--navy-900);font-weight:800}
+.ceo-sign .seal{font-family:var(--display);color:var(--steel-600);border:1px solid rgba(47,127,196,.4);border-radius:8px;padding:3px 10px;font-size:13px;letter-spacing:.1em}
+
+/* ===== Vision ===== */
+.vision{overflow:hidden;background:var(--navy-900)}
+.vision-bg{position:absolute;inset:0;background:url('assets/parts.jpg') center/cover no-repeat;opacity:.2;z-index:0}
+.vision::before{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,25,47,.97) 0%,rgba(10,25,47,.9) 42%,rgba(10,25,47,.62) 100%);z-index:1}
+.vision .wrap{position:relative;z-index:2}
+.vision-top{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,5vw,70px);align-items:end}
+.vision-en{font-size:clamp(34px,4.7vw,64px);line-height:1.08;letter-spacing:-.02em;font-weight:800;margin-top:21px;color:#fff}
+.vision-en span{color:var(--steel-300)}
+.vision-desc p{font-size:clamp(16px,1.4vw,19px);line-height:1.85;color:rgba(224,238,252,.82)}
+.vision-desc strong{display:block;font-size:clamp(20px,2vw,26px);color:#fff;line-height:1.5;margin-bottom:10px;letter-spacing:-.02em;font-weight:700}
+.mission-label{margin-top:clamp(46px,6vw,76px);font-size:11.5px;letter-spacing:.3em;color:var(--steel-300);font-weight:700;display:flex;align-items:center;gap:14px}
+.mission-label::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.14)}
+.mission-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.mission{position:relative;padding:28px 26px 30px;border-radius:18px;border:1px solid rgba(255,255,255,.13);background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));overflow:hidden;transition:transform .35s,border-color .35s,background .35s}
+.mission:hover{transform:translateY(-6px);border-color:rgba(90,163,223,.55);background:linear-gradient(160deg,rgba(90,163,223,.16),rgba(255,255,255,.02))}
+.mission .m-num{font-family:var(--display);font-size:15px;color:var(--steel-400);letter-spacing:.08em}
+.mission h3{font-size:clamp(19px,1.9vw,25px);font-weight:800;letter-spacing:.01em;margin:26px 0 6px;line-height:1.25}
+.mission h3 span{display:block;font-size:13px;font-weight:600;color:var(--steel-300);letter-spacing:.05em;margin-top:6px}
+.mission p{font-size:14px;line-height:1.75;color:rgba(221,235,250,.68);margin-top:14px}
+
+/* ===== Business ===== */
+.tabs{display:inline-flex;padding:6px;gap:4px;border-radius:999px;background:#e3ebf5;margin-bottom:36px;flex-wrap:wrap}
+.tab{display:inline-flex;align-items:center;gap:10px;border:0;background:transparent;padding:13px 24px;border-radius:999px;font-size:15px;font-weight:700;color:#4a5d74;letter-spacing:-.01em;transition:background .25s,color .25s,box-shadow .25s}
+.tab .t-code{font-family:var(--display);font-size:13px;letter-spacing:.05em;color:var(--steel-500)}
+.tab:hover{color:var(--navy-900)}
+.tab[aria-selected="true"]{background:var(--navy-900);color:#fff;box-shadow:0 14px 28px -14px rgba(10,25,47,.65)}
+.tab[aria-selected="true"] .t-code{color:var(--steel-300)}
+.biz-panel{display:none}
+.biz-panel.active{display:block;animation:panelIn .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes panelIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.biz-lead{display:flex;gap:22px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-left:4px solid var(--steel-500);border-radius:16px;padding:24px 28px;margin-bottom:26px;box-shadow:0 20px 44px -36px rgba(10,25,47,.4)}
+.biz-no{font-family:var(--display);font-size:42px;line-height:1;color:var(--steel-400);flex:none}
+.biz-lead h3{font-size:clamp(20px,2vw,27px);font-weight:800;color:var(--navy-900);letter-spacing:-.02em;margin-bottom:8px}
+.biz-lead h3 small{font-size:.6em;color:var(--steel-600);font-weight:700;margin-left:6px;letter-spacing:0}
+.biz-lead p{font-size:15px;line-height:1.78;color:var(--muted);max-width:860px}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:border-color .25s,box-shadow .25s}
+.cat:hover{border-color:#b9d3ec;box-shadow:0 16px 34px -26px rgba(10,25,47,.4)}
+.cat h4{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:var(--navy-800);letter-spacing:.01em;margin-bottom:7px}
+.cat h4::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--steel-500);flex:none}
+.cat p{font-size:13px;line-height:1.65;color:var(--muted);word-break:keep-all}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
+.product{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .35s,box-shadow .35s,border-color .35s}
+.product:hover{transform:translateY(-6px);box-shadow:0 26px 48px -26px rgba(10,25,47,.45);border-color:#b9d3ec}
+.product-img{aspect-ratio:4/3;background:#eef2f7;overflow:hidden}
+.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.product:hover .product-img img{transform:scale(1.07)}
+.product figcaption{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px}
+.p-name{font-size:15px;font-weight:700;color:var(--navy-900);line-height:1.4}
+.p-cat{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--steel-600);text-transform:uppercase}
+.biz-note{display:flex;gap:10px;align-items:flex-start;margin-top:22px;font-size:13px;color:var(--muted);line-height:1.65}
+.biz-note .ico{color:var(--steel-500);margin-top:2px}
+
+/* ===== Partners ===== */
+.partner-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.partner{display:flex;flex-direction:column;gap:12px;padding:22px 20px 18px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;min-height:158px}
+.partner::after{content:'';position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--steel-500),var(--steel-300));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.partner:hover{transform:translateY(-5px);box-shadow:0 24px 46px -28px rgba(10,25,47,.42);border-color:#b9d3ec}
+.partner:hover::after{transform:scaleX(1)}
+.p-mono{font-family:var(--display);font-size:21px;letter-spacing:.04em;color:var(--steel-500);line-height:1}
+.p-name{font-size:15px;font-weight:700;color:var(--navy-900);line-height:1.4}
+.p-url{margin-top:auto;font-size:12px;color:var(--muted);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.p-url .ico{color:var(--steel-500);width:15px;height:15px;transition:transform .25s}
+.partner:hover .p-url .ico{transform:translate(2px,-2px)}
+.partner-note{margin-top:20px;font-size:12.5px;color:var(--muted)}
+
+/* ===== Record ===== */
+.record{background:radial-gradient(1100px 520px at 88% 0%,#14345e 0%,rgba(20,52,94,0) 62%),var(--navy-900);overflow:hidden}
+.record::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(180deg,rgba(0,0,0,.8),transparent 76%);pointer-events:none}
+.record .wrap{position:relative;z-index:1}
+.record-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(32px,5vw,76px);align-items:start}
+.record-intro{position:sticky;top:110px}
+.record-intro .sec-head{margin-bottom:0}
+.rec-summary{display:flex;gap:34px;margin-top:30px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14)}
+.rec-summary strong{display:block;font-family:var(--display);font-weight:400;font-size:42px;line-height:1;color:#fff}
+.rec-summary span{display:block;margin-top:8px;font-size:12.5px;color:rgba(221,235,250,.62);line-height:1.5}
+.record-list{border-top:1px solid rgba(255,255,255,.13)}
+.rec{display:grid;grid-template-columns:124px 1fr;gap:24px;padding:24px 4px;border-bottom:1px solid rgba(255,255,255,.13);position:relative;transition:background .3s,padding .3s}
+.rec:hover{background:rgba(90,163,223,.06);padding-left:14px}
+.rec-year{font-family:var(--display);font-weight:400;font-size:34px;line-height:1.1;color:var(--steel-300);letter-spacing:.02em}
+.rec-body h3{font-size:clamp(17px,1.5vw,20px);font-weight:700;line-height:1.45;letter-spacing:-.01em;color:#fff;margin-bottom:10px}
+.rec-meta{display:flex;flex-wrap:wrap;gap:8px}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:12.5px;font-weight:600;background:rgba(90,163,223,.15);color:#cfe6fa;border:1px solid rgba(90,163,223,.28)}
+.tag.tone{background:rgba(255,255,255,.05);color:rgba(235,244,255,.78);border-color:rgba(255,255,255,.14)}
+.cap-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:clamp(44px,5vw,64px)}
+.cap{padding:24px 22px 26px;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.01));transition:transform .3s,border-color .3s}
+.cap:hover{transform:translateY(-5px);border-color:rgba(90,163,223,.5)}
+.cap-ico{width:42px;height:42px;border-radius:12px;background:rgba(90,163,223,.16);color:var(--steel-300);display:grid;place-items:center;margin-bottom:16px}
+.cap-ico .ico{width:20px;height:20px}
+.cap h4{font-size:16px;font-weight:700;color:#fff;margin-bottom:8px;line-height:1.45}
+.cap p{font-size:13.5px;line-height:1.72;color:rgba(221,235,250,.66)}
+
+/* ===== Agent ===== */
+.agent-brand{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:30px}
+.agent-logo-txt{font-size:clamp(25px,2.8vw,36px);font-weight:800;letter-spacing:.01em;color:var(--navy-900);line-height:1}
+.agent-logo-txt em{display:block;font-style:normal;font-weight:600;font-size:.42em;letter-spacing:.22em;color:var(--steel-500);margin-top:5px}
+.badge-agent{display:inline-flex;align-items:center;gap:8px;padding:8px 15px;border-radius:999px;background:var(--navy-900);color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.04em}
+.badge-agent .ico{color:var(--steel-300)}
+.agent-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,60px);align-items:center}
+.agent-copy>p{font-size:16px;line-height:1.86;color:#33465e}
+.agent-copy>p strong{color:var(--navy-900);font-weight:700}
+.adv-title{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--steel-600);margin:26px 0 12px}
+.adv-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.adv{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14px;font-weight:600;color:var(--navy-800);transition:.25s}
+.adv:hover{border-color:#b9d3ec;transform:translateY(-2px)}
+.adv .ico{color:var(--steel-500);width:17px;height:17px}
+.rope-products{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.rope-prod{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:.3s}
+.rope-prod:hover{transform:translateY(-4px);box-shadow:0 20px 40px -26px rgba(10,25,47,.45)}
+.rope-prod img{width:100%;height:112px;object-fit:cover;background:#dce8f4}
+.rope-prod span{display:block;padding:10px 14px;font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--steel-600)}
+.agent-visual{position:relative}
+.rope-main{border-radius:24px;overflow:hidden;aspect-ratio:1/1;background:#e6eef6;box-shadow:var(--shadow)}
+.rope-main img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s}
+.agent-visual:hover .rope-main img{transform:scale(1.045)}
+.rope-badge{position:absolute;left:-16px;bottom:28px;background:var(--navy-900);color:#fff;padding:18px 22px;border-radius:16px;box-shadow:var(--shadow);max-width:260px;border:1px solid rgba(255,255,255,.08)}
+.rope-badge strong{display:block;font-size:15px;margin-bottom:5px;letter-spacing:-.01em}
+.rope-badge span{font-size:12.5px;line-height:1.55;color:rgba(221,235,250,.7)}
+.app-block{margin-top:clamp(48px,6vw,76px)}
+.app-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.app-head h3{font-size:clamp(21px,2.2vw,28px);font-weight:800;letter-spacing:-.02em;color:var(--navy-900)}
+.app-tags{display:flex;flex-wrap:wrap;gap:8px}
+.app-tag{padding:8px 14px;border-radius:8px;background:#eaf2fa;font-size:13px;font-weight:600;color:#31465f;transition:.25s}
+.app-tag:hover{background:var(--navy-900);color:#fff}
+.app-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.app-photo{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:#e6eef6}
+.app-photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.app-photo:hover img{transform:scale(1.055)}
+.app-photo figcaption{position:absolute;left:14px;bottom:12px;padding:7px 13px;border-radius:999px;background:rgba(6,17,34,.8);backdrop-filter:blur(6px);color:#fff;font-size:12.5px;font-weight:600}
+.agent-cta{margin-top:clamp(36px,4vw,52px);display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;background:linear-gradient(120deg,var(--navy-900),#12325a);color:#fff;border-radius:22px;padding:30px clamp(24px,3.4vw,40px);position:relative;overflow:hidden}
+.agent-cta::after{content:'';position:absolute;right:-40px;top:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(90,163,223,.35),transparent 70%);pointer-events:none}
+.agent-cta p{font-size:clamp(17px,1.9vw,23px);font-weight:700;letter-spacing:-.02em;position:relative;z-index:1}
+.agent-cta span{display:block;margin-top:5px;font-size:13.5px;font-weight:400;color:rgba(221,235,250,.68)}
+
+/* ===== Contact ===== */
+.contact{background:radial-gradient(900px 460px at 8% 4%,#12345e 0%,rgba(18,52,94,0) 60%),var(--navy-900);overflow:hidden}
+.contact-grid{display:grid;grid-template-columns:1fr 1.06fr;gap:clamp(30px,4.5vw,64px);align-items:start}
+.info-row{display:grid;grid-template-columns:104px 1fr auto;gap:14px;align-items:center;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.11)}
+.info-row .lbl{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--steel-300)}
+.info-row .val{font-size:15.5px;color:#eef6ff;line-height:1.55;font-weight:500}
+.info-row .val small{display:block;font-size:13px;color:rgba(221,235,250,.58);font-weight:400;margin-top:2px}
+.info-row .val a:hover{color:var(--steel-300)}
+.icon-btn{width:38px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);display:grid;place-items:center;color:#bfdcf5;transition:.22s;flex:none}
+.icon-btn:hover{background:var(--steel-500);border-color:var(--steel-500);color:#fff}
+.icon-btn .ico{width:17px;height:17px}
+.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.fact{padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09)}
+.fact span{display:block;font-size:11px;letter-spacing:.1em;color:rgba(221,235,250,.55);margin-bottom:5px;font-weight:600}
+.fact strong{font-size:14px;font-weight:700;color:#f3f9ff;line-height:1.45}
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.form-card{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(24px,3vw,38px);box-shadow:0 36px 90px -36px rgba(0,0,0,.65)}
+.form-card h3{font-size:21px;font-weight:800;letter-spacing:-.02em;color:var(--navy-900);margin-bottom:6px}
+.form-card .fc-sub{font-size:13.5px;color:var(--muted);margin-bottom:22px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+.field label{font-size:12.5px;font-weight:700;color:#33465c}
+.field label .req{color:#cf5439;margin-left:2px}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#f8fbff;color:var(--ink);font-size:14.5px;line-height:1.5;outline:none;transition:border-color .2s,box-shadow .2s,background .2s;-webkit-appearance:none;appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23586a80' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--steel-500);box-shadow:0 0 0 3px rgba(90,163,223,.2);background:#fff}
+.field input::placeholder,.field textarea::placeholder{color:#9aabc0}
+.field textarea{min-height:118px;resize:vertical}
+.field.err input,.field.err textarea,.field.err select{border-color:#d2604a;background:#fff8f6}
+.check-row{display:flex;gap:9px;align-items:flex-start;font-size:12.5px;line-height:1.55;color:var(--muted);margin:2px 0 18px}
+.check-row input{margin-top:3px;width:16px;height:16px;accent-color:var(--steel-500);flex:none}
+.form-note{display:none;margin-top:14px;padding:13px 15px;border-radius:10px;font-size:13px;line-height:1.6;background:#e9f5ee;color:#1c6740;border:1px solid #c4e3d1}
+.form-note.show{display:block}
+.form-note.err{background:#fdeeea;color:#a33b24;border-color:#f3cabf}
+.form-privacy{font-size:11.5px;color:#8b9bb0;margin-top:12px;line-height:1.6}
+.location-card{margin-top:clamp(40px,5vw,60px);display:grid;grid-template-columns:1.12fr .88fr;border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.035)}
+.map-art{position:relative;min-height:350px;background:#0b2440}
+.map-art svg{position:absolute;inset:0;width:100%;height:100%}
+.addr-box{padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.addr-box .ab-kicker{font-size:11.5px;font-weight:800;letter-spacing:.18em;color:var(--steel-300)}
+.addr-box h3{font-size:clamp(20px,2vw,26px);font-weight:800;letter-spacing:-.02em}
+.addr-box .road{font-size:16px;line-height:1.6;color:#eef6ff;font-weight:600}
+.addr-box .road small{display:block;font-size:13.5px;font-weight:400;color:rgba(221,235,250,.6);margin-top:4px}
+.addr-box .en{font-size:12.5px;color:rgba(221,235,250,.55);line-height:1.6}
+.addr-box .ab-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.notice-strip{margin-top:22px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:15px 20px;border-radius:14px;border:1px dashed rgba(255,255,255,.16);background:rgba(255,255,255,.035);font-size:13.5px;color:rgba(221,235,250,.82)}
+.notice-strip .ntag{padding:4px 10px;border-radius:6px;background:var(--steel-300);color:var(--navy-900);font-size:11.5px;font-weight:800;letter-spacing:.1em}
+.notice-strip strong{color:#fff;font-weight:700}
+.notice-strip .ndate{color:rgba(221,235,250,.55);font-size:12.5px}
+
+/* ===== Footer ===== */
+.site-footer{background:#060f1d;color:rgba(221,235,250,.68);padding:56px 0 32px;border-top:1px solid rgba(255,255,255,.07)}
+.footer-top{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.09)}
+.footer-brand img{height:42px}
+.footer-brand p{margin-top:12px;font-size:13px;letter-spacing:.02em;color:rgba(221,235,250,.62)}
+.footer-nav{display:flex;gap:8px 26px;flex-wrap:wrap;align-items:center}
+.footer-nav a{font-size:13.5px;font-weight:600;color:rgba(232,243,255,.8);transition:color .2s}
+.footer-nav a:hover{color:#fff}
+.footer-info{margin-top:24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12.5px;line-height:1.85}
+.footer-info strong{color:#fff;font-weight:700}
+.footer-info .fi-right{text-align:right;color:rgba(221,235,250,.5)}
+
+/* ===== Floating ===== */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,18px);background:#0f3159;color:#fff;padding:12px 20px;border-radius:999px;font-size:13.5px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:220;box-shadow:0 22px 50px -14px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.14);white-space:nowrap;max-width:92vw}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:var(--navy-900);color:#fff;display:grid;place-items:center;z-index:90;opacity:0;visibility:hidden;transform:translateY(8px);transition:.3s;box-shadow:0 16px 36px -12px rgba(0,0,0,.5)}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--steel-500);border-color:var(--steel-500)}
+
+/* ===== Responsive ===== */
+@media (max-width:1180px){
+  .nav-link{padding:10px 13px;font-size:15px}
+  .nav-cta{padding:10px 16px;font-size:13px}
+}
+@media (max-width:1024px){
+  .navbar{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .hamburger{display:flex}
+  .nav{position:fixed;top:0;right:0;bottom:0;width:min(88vw,390px);background:#0a192f;border-left:1px solid rgba(255,255,255,.09);box-shadow:-24px 0 70px rgba(0,0,0,.55);transform:translateX(104%);transition:transform .38s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column;justify-content:flex-start;overflow-y:auto;padding:96px 22px 40px;z-index:120;gap:0}
+  body.menu-open .nav{transform:none}
+  body.menu-open::before{content:'';position:fixed;inset:0;background:rgba(3,9,18,.62);backdrop-filter:blur(3px);z-index:110}
+  body.menu-open{overflow:hidden}
+  .nav-list{flex-direction:column;align-items:stretch;gap:2px;width:100%}
+  .nav-list>li{border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav-list>li>.nav-link{width:100%;justify-content:space-between;padding:15px 6px;font-size:17px;border-radius:0}
+  .nav-list>li>.nav-link::after{display:none}
+  .nav-link .chev{margin-left:auto;width:14px;height:14px}
+  .nav-list>li.open>.nav-link .chev{transform:rotate(180deg)}
+  .drop{position:static;opacity:1;visibility:visible;transform:none;display:none;background:transparent;border:0;box-shadow:none;padding:0 0 12px 6px;min-width:0}
+  .nav-list>li.open>.drop{display:block}
+  .drop a{padding:11px 12px;font-size:15px;color:rgba(221,235,250,.8)}
+  .nav-cta{display:none}
+  .nav-mobile-foot{display:flex;flex-direction:column;gap:10px;margin-top:26px;width:100%}
+  .nav-mobile-foot .btn{width:100%}
+  .nav-mobile-foot .nm-tel{font-size:13px;color:rgba(221,235,250,.65);line-height:1.7;text-align:center;margin-top:6px}
+  .nav-mobile-foot .nm-tel strong{color:#fff;font-size:16px;display:block}
+  .topbar .tb-right a:last-child{display:none}
+  .hero-tag{display:none}
+  .company-grid{grid-template-columns:1fr;gap:40px}
+  .company-visual{max-width:640px}
+  .ceo-card{grid-template-columns:200px 1fr}
+  .vision-top{grid-template-columns:1fr;gap:24px;align-items:start}
+  .record-grid{grid-template-columns:1fr;gap:34px}
+  .record-intro{position:static}
+  .record-intro .sec-head{margin-bottom:0}
+  .rec-summary{margin-top:24px}
+  .cap-grid{grid-template-columns:repeat(2,1fr)}
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+  .product-grid{grid-template-columns:repeat(3,1fr)}
+  .partner-grid{grid-template-columns:repeat(3,1fr)}
+  .agent-grid{grid-template-columns:1fr;gap:36px}
+  .agent-visual{max-width:520px;width:100%;margin-inline:auto}
+  .contact-grid{grid-template-columns:1fr}
+  .location-card{grid-template-columns:1fr}
+  .map-art{min-height:280px}
+}
+@media (max-width:760px){
+  :root{--header-h:64px}
+  .topbar{display:none}
+  .hero{padding-top:var(--header-h);min-height:min(100svh,860px)}
+  .hero-bg{background-position:74% 50%}
+  .hero::before{background:linear-gradient(180deg,rgba(4,13,27,.72) 0%,rgba(5,16,33,.66) 40%,rgba(5,16,33,.86) 78%,rgba(5,14,28,.96) 100%)}
+  .hero-copy{padding:26px 0 34px}
+  .hero h1{font-size:clamp(34px,9.4vw,46px);margin:18px 0 18px}
+  .hero-actions{margin-top:28px}
+  .hero-actions .btn{flex:1 1 auto;padding:14px 20px;font-size:14.5px}
+  .hero-stats-inner{grid-template-columns:1fr 1fr}
+  .hero-stats .stat{padding:16px 14px 18px;border-left:1px solid rgba(255,255,255,.12)}
+  .hero-stats .stat:nth-child(odd){border-left:0;padding-left:0}
+  .hero-stats .stat:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}
+  .stat-num{font-size:28px}
+  .stat-num.stat-word{font-size:24px}
+  .stat-label{font-size:12px;margin-top:5px}
+  .mission-grid{grid-template-columns:1fr}
+  .tabs{display:flex;width:100%;border-radius:16px}
+  .tab{flex:1;justify-content:center;padding:12px 10px;font-size:13.5px;text-align:center;border-radius:12px;line-height:1.3}
+  .tab .t-code{display:none}
+  .biz-lead{padding:20px 18px;gap:14px}
+  .biz-no{font-size:32px}
+  .cat-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .product-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .product figcaption{padding:11px 12px 13px}
+  .p-name{font-size:13.5px}
+  .p-cat{font-size:10.5px}
+  .partner-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .partner{padding:18px 16px 14px;min-height:136px}
+  .p-name{font-size:14px}
+  .ceo-card{grid-template-columns:1fr;padding:24px 20px}
+  .ceo-photo{max-width:180px}
+  .company-badge{left:12px;padding:14px 16px;gap:12px}
+  .company-badge .cb-num{font-size:30px;padding-right:12px}
+  .mt{grid-template-columns:96px 1fr}
+  .rec{grid-template-columns:1fr;gap:8px;padding:20px 0}
+  .rec-year{font-size:26px}
+  .rec:hover{padding-left:0}
+  .cap-grid{grid-template-columns:1fr}
+  .adv-list{grid-template-columns:1fr}
+  .rope-products{grid-template-columns:1fr 1fr}
+  .rope-badge{left:10px;bottom:14px;padding:14px 16px;max-width:220px}
+  .app-photos{grid-template-columns:1fr;gap:12px}
+  .app-photo{aspect-ratio:16/9}
+  .form-row{grid-template-columns:1fr;gap:0}
+  .fact-grid{grid-template-columns:1fr 1fr}
+  .info-row{grid-template-columns:84px 1fr auto;gap:10px}
+  .info-row .val{font-size:14.5px}
+  .footer-info{flex-direction:column}
+  .footer-info .fi-right{text-align:left}
+  .agent-cta{padding:24px 20px}
+  .agent-cta .btn{width:100%}
+  .to-top{right:14px;bottom:14px;width:42px;height:42px}
+}
+@media (max-width:420px){
+  .wrap{width:calc(100% - 36px)}
+  .hero h1{font-size:33px}
+  .brand img{height:36px}
+  .brand .brand-sub{display:none}
+  .fact-grid{grid-template-columns:1fr 1fr}
+  .cat-grid{grid-template-columns:1fr}
+  .partner-grid{grid-template-columns:1fr 1fr}
+  .hero-stats .stat{padding:14px 12px 16px}
+  .stat-num{font-size:26px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- SVG icon sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.9 2.2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-fax" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18h12v4H6zM4 9h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-ship" viewBox="0 0 24 24"><path d="M3 15l2-5h14l2 5-9 4-9-4zM6 10V6h12v4M12 3v3M4 20c2 0 2-1 4-1s2 1 4 1 2-1 4-1 2 1 4 1"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8zM3 8l9 5 9-5M12 13v9"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-rope" viewBox="0 0 24 24"><path d="M4 6c4-3 12-3 16 0M4 12c4-3 12-3 16 0M4 18c4-3 12-3 16 0M8 4v16M16 4v16"/></symbol>
+</svg>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="topbar">
+    <div class="wrap">
+      <div class="tb-left"><span class="tb-dot"></span>특수선 함수품 · 선용품 · 선박기자재 · 선박엔진부품 공급 전문기업</div>
+      <div class="tb-right">
+        <a href="tel:+82512053690">TEL 051-205-3690</a>
+        <a href="mailto:samcorporation11@gmail.com">samcorporation11@gmail.com</a>
+        <a href="#location">오시는 길</a>
+      </div>
+    </div>
+  </div>
+  <div class="navbar">
+    <div class="wrap">
+      <a href="#top" class="brand" aria-label="SAM CORPORATION 홈으로">
+        <img src="assets/logo_white.png" alt="SAM CORPORATION">
+        <span class="brand-sub"><strong>SAM CORPORATION</strong><span>EST. 1998 · BUSAN</span></span>
+      </a>
+      <nav class="nav" id="siteNav" aria-label="주 메뉴">
+        <ul class="nav-list">
+          <li class="has-drop" data-section="company">
+            <button class="nav-link drop-toggle" type="button" data-target="#company" aria-expanded="false">기업정보 <svg class="ico chev"><use href="#i-chev"/></svg></button>
+            <div class="drop">
+              <a href="#company">회사소개 <small>COMPANY</small></a>
+              <a href="#ceo">CEO 인사말 <small>GREETING</small></a>
+              <a href="#vision">VISION &amp; MISSION <small>VISION</small></a>
+              <a href="#contact">오시는 길 <small>LOCATION</small></a>
+            </div>
+          </li>
+          <li class="has-drop" data-section="business">
+            <button class="nav-link drop-toggle" type="button" data-target="#business" aria-expanded="false">사업분야 <svg class="ico chev"><use href="#i-chev"/></svg></button>
+            <div class="drop">
+              <a href="#business" data-tab-link="special">특수선 함수품 공급(초도) <small>NEWBUILD</small></a>
+              <a href="#business" data-tab-link="operating">운항선 선용품 공급 <small>OPERATING</small></a>
+            </div>
+          </li>
+          <li data-section="record"><a class="nav-link" href="#record">회사실적</a></li>
+          <li data-section="agent"><a class="nav-link" href="#agent">AGENT</a></li>
+          <li class="has-drop" data-section="contact">
+            <button class="nav-link drop-toggle" type="button" data-target="#contact" aria-expanded="false">고객센터 <svg class="ico chev"><use href="#i-chev"/></svg></button>
+            <div class="drop">
+              <a href="#contact">온라인 문의 <small>INQUIRY</small></a>
+              <a href="#location">오시는 길 <small>LOCATION</small></a>
+              <a href="#notice">공지사항 <small>NOTICE</small></a>
+            </div>
+          </li>
+        </ul>
+        <a href="#contact" class="nav-cta">온라인 문의 <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <div class="nav-mobile-foot">
+          <a href="#contact" class="btn btn-primary">온라인 문의하기 <svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a href="tel:+82512053690" class="btn btn-ghost">대표전화 연결</a>
+          <p class="nm-tel"><strong>051-205-3690</strong>부산광역시 사하구 장림로 78-9</p>
+        </div>
+      </nav>
+      <button class="hamburger" id="btnMenu" type="button" aria-label="메뉴 열기" aria-controls="siteNav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- ===== HERO ===== -->
+<section class="hero" aria-label="히어로">
+  <div class="hero-bg" role="img" aria-label="해상에서 항해하는 경비함정"></div>
+  <div class="hero-inner">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="eyebrow reveal">SAM CORPORATION · SINCE 1998</span>
+        <h1 class="reveal d1">모든 선박에,<br><span class="accent">정확한 솔루션</span>을.</h1>
+        <p class="hero-sub reveal d2">특수선 함수품과 운항선 선용품, 선박기자재, 선박엔진부품까지.<br>부산항 인접 거점과 직수입 시스템으로 신조선부터 운항선까지 한 번에 공급합니다.</p>
+        <div class="hero-actions reveal d3">
+          <a href="#business" class="btn btn-primary">사업분야 보기 <svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a href="#record" class="btn btn-ghost">납품 실적 보기 <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="wrap hero-stats-inner">
+          <div class="stat">
+            <span class="stat-num" data-count="1998">1998</span>
+            <span class="stat-label">삼육엔지니어링 설립<br>회사의 근간</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="2014">2014</span>
+            <span class="stat-label">SAM CORPORATION<br>사업 재편</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num"><span data-count="7">7</span><small>건</small></span>
+            <span class="stat-label">신조선 주요 납품 실적<br>2015 – 2018</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num stat-word">AGENT</span>
+            <span class="stat-label">DYNAMICA Ropes ApS<br>국내 Agent</span>
+          </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMPANY ===== -->
+<section id="company" class="light">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="num">01</span>COMPANY</span>
+      <h2>1998년 삼육엔지니어링에서 시작된<br><em>조선·해양 공급의 길</em></h2>
+      <p>SAM CORPORATION의 근간은 1998년 설립된 삼육엔지니어링으로부터 시작됩니다. 선박 디젤엔진 수리와 엔진 부속품 공급에서 출발해, 2014년 사업을 전면 재편하고 특수선 함수품·선용품 공급 전문기업으로 성장해 왔습니다.</p>
+    </div>
+
+    <div class="company-grid">
+      <div class="company-visual reveal">
+        <figure class="company-photo">
+          <img src="assets/shipyard.jpg" alt="조선소의 대형 선박과 항만 크레인" loading="lazy">
+        </figure>
+        <div class="company-badge">
+          <span class="cb-num">1998</span>
+          <span>삼육엔지니어링 설립<br>선박 디젤엔진 수리 · 엔진 부속품 공급</span>
+        </div>
+      </div>
+
+      <div class="company-body reveal d1">
+        <p class="lead">“고객의 수요 충족을 제1의 가치로 삼습니다.”</p>
+        <p>당시 선박 디젤엔진 수리와 엔진 부속품 공급을 전문으로 하는 회사로서 성장했지만, 관련 산업의 침체로 인해 <strong>2014년 사업종목을 전면 개편</strong>하여 <strong>SAM CORPORATION</strong>이라는 회사로 사명을 변경하고 사업 확장에 박차를 가하고 있습니다.</p>
+        <p>SAM CORPORATION은 특수선(해군함·해경함·해경함정·연구선·실습선)에 함수품을 전문으로 공급함은 물론, 부산항과의 접근성이 용이한 지리적 이점을 살려 국내·외 운항 선박에 선용품을 공급하고 있습니다.</p>
+        <div class="company-points">
+          <div class="point">
+            <span class="pt-ico"><svg class="ico"><use href="#i-globe"/></svg></span>
+            <div><strong>직수입 시스템 &amp; 생산자 직거래</strong><span>중간 유통 단계를 줄여 가격경쟁력을 확보합니다.</span></div>
+          </div>
+          <div class="point">
+            <span class="pt-ico"><svg class="ico"><use href="#i-pin"/></svg></span>
+            <div><strong>부산항 인접 거점</strong><span>부산항 접근성이 용이해 운항 선박의 수요에 신속히 대응합니다.</span></div>
+          </div>
+          <div class="point">
+            <span class="pt-ico"><svg class="ico"><use href="#i-shield"/></svg></span>
+            <div><strong>고객 수요 제일주의</strong><span>고객의 수요 충족을 제1의 가치로 삼아 신뢰를 쌓아 왔습니다.</span></div>
+          </div>
+        </div>
+        <div class="mini-timeline">
+          <div class="mt"><span class="mt-year">1998</span><span>삼육엔지니어링 설립<em>선박 디젤엔진 수리 · 엔진 부속품 공급</em></span></div>
+          <div class="mt"><span class="mt-year">2014</span><span>SAM CORPORATION 사업 재편<em>특수선 함수품 · 선용품 공급</em></span></div>
+          <div class="mt"><span class="mt-year">2015–2018</span><span>신조선 함수품 납품<em>STX조선해양 · 방위사업청 · 1함대 사령부</em></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ceo-card reveal" id="ceo">
+      <figure class="ceo-photo">
+        <img src="assets/ceo.jpg" alt="SAM CORPORATION 대표 송샘" loading="lazy">
+      </figure>
+      <div class="ceo-body">
+        <blockquote>“오늘날의 SAM CORPORATION이 있기까지는 고객님들의 절대적인 지지와 성원이 있었다는 것을 잊지 않고, 최상의 솔루션을 제공하기 위해 최선을 다할 것을 약속합니다.”</blockquote>
+        <p>2014년 특수선 함수품 및 선용품 공급으로 사업을 재편한 이후, 신조선에 대한 함수품 공급시스템 확립과 체계적인 재고관리를 통한 원가 절감으로 고객께 보답하고 있습니다.</p>
+        <div class="ceo-sign"><strong>대표 송샘</strong><span>·</span><span>SAM CORPORATION</span><span class="seal">CEO</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VISION ===== -->
+<section id="vision" class="dark vision">
+  <div class="vision-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="vision-top">
+      <div class="reveal">
+        <span class="kicker"><span class="num">02</span>VISION &amp; MISSION</span>
+        <h2 class="vision-en">GLOBAL LEADING<br><span>SOLUTION PROVIDER</span><br>FOR SHIPS</h2>
+      </div>
+      <div class="vision-desc reveal d1">
+        <p><strong>“모든 선박에 솔루션을 제공한다.”</strong></p>
+        <p>SAM CORPORATION은 이 비전과 세심한 관심, 선제적 대응 그리고 전문성을 미션으로 하여 전 세계 1등 함수품 공급업체로 도약을 목표로 하고 있습니다.</p>
+      </div>
+    </div>
+    <div class="mission-label reveal">MISSION</div>
+    <div class="mission-grid">
+      <article class="mission reveal">
+        <span class="m-num">01</span>
+        <h3>ATTENTION TO DETAILS<span>세심한 관심</span></h3>
+        <p>작은 부품 하나까지 정확하게. 신조선 함수품 공급시스템과 체계적인 재고관리로 디테일을 지킵니다.</p>
+      </article>
+      <article class="mission reveal d1">
+        <span class="m-num">02</span>
+        <h3>PROACTIVENESS<span>선제적 대응</span></h3>
+        <p>고객의 수요를 먼저 살피고, 부산항 인접 거점과 직수입 시스템으로 빠르게 대응합니다.</p>
+      </article>
+      <article class="mission reveal d2">
+        <span class="m-num">03</span>
+        <h3>PROFESSIONAL<span>전문성</span></h3>
+        <p>특수선 함수품과 선용품, 선박엔진부품을 아우르는 전문성으로 최상의 솔루션을 제공합니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BUSINESS ===== -->
+<section id="business" class="paper">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="num">03</span>BUSINESS</span>
+      <h2>특수선 함수품부터<br><em>운항선 선용품</em>까지</h2>
+      <p>신조선에 초도 공급되는 특수선 함수품과 국내·외 운항 선박에 공급하는 선용품. 두 축의 사업 포트폴리오로 선박의 빈 곳을 채웁니다.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="사업분야 선택">
+      <button class="tab" id="tab-special" type="button" role="tab" aria-selected="true" aria-controls="panel-special" data-tab="special"><span class="t-code">A</span>특수선 함수품 공급(초도)</button>
+      <button class="tab" id="tab-operating" type="button" role="tab" aria-selected="false" aria-controls="panel-operating" data-tab="operating" tabindex="-1"><span class="t-code">B</span>운항선 선용품 공급</button>
+    </div>
+
+    <!-- Panel A -->
+    <div class="biz-panel active" id="panel-special" role="tabpanel" aria-labelledby="tab-special">
+      <div class="biz-lead reveal">
+        <span class="biz-no">A</span>
+        <div>
+          <h3>특수선 함수품 공급 <small>(초도)</small></h3>
+          <p>신조선에 초도 공급되는 특수선 함수품입니다. 해군함·해경함·해경함정·연구선·실습선 등 특수선에 필요한 갑판·기관·보수·보급·의무·계기·전기·전자·내연·수공구·조타·항해 품목을 공급합니다.</p>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <figure class="product reveal">
+          <div class="product-img"><img src="assets/products/deck_shackle.jpg" alt="무어링 샤클" loading="lazy"></div>
+          <figcaption><span class="p-cat">갑판 · DECK</span><span class="p-name">Mooring Shackle</span></figcaption>
+        </figure>
+        <figure class="product reveal d1">
+          <div class="product-img"><img src="assets/products/deck_lifebuoy.jpg" alt="구명부환" loading="lazy"></div>
+          <figcaption><span class="p-cat">갑판 · DECK</span><span class="p-name">구명부환</span></figcaption>
+        </figure>
+        <figure class="product reveal d2">
+          <div class="product-img"><img src="assets/products/deck_lifejacket.jpg" alt="팽창식 구명조끼" loading="lazy"></div>
+          <figcaption><span class="p-cat">갑판 · DECK</span><span class="p-name">팽창식 구명조끼</span></figcaption>
+        </figure>
+        <figure class="product reveal d3">
+          <div class="product-img"><img src="assets/products/eng_hoist.jpg" alt="호이스트" loading="lazy"></div>
+          <figcaption><span class="p-cat">기관 · ENGINE</span><span class="p-name">Hoist</span></figcaption>
+        </figure>
+        <figure class="product reveal">
+          <div class="product-img"><img src="assets/products/eng_oiltest.jpg" alt="오일 테스트 키트" loading="lazy"></div>
+          <figcaption><span class="p-cat">기관 · ENGINE</span><span class="p-name">Oil Test Kit</span></figcaption>
+        </figure>
+        <figure class="product reveal d1">
+          <div class="product-img"><img src="assets/products/fire_nozzle.jpg" alt="만능노즐" loading="lazy"></div>
+          <figcaption><span class="p-cat">보수 · REPAIR</span><span class="p-name">만능노즐</span></figcaption>
+        </figure>
+        <figure class="product reveal d2">
+          <div class="product-img"><img src="assets/products/splint.jpg" alt="골절부목" loading="lazy"></div>
+          <figcaption><span class="p-cat">의무 · MEDICAL</span><span class="p-name">골절부목</span></figcaption>
+        </figure>
+        <figure class="product reveal d3">
+          <div class="product-img"><img src="assets/products/oscilloscope.jpg" alt="오실로스코프" loading="lazy"></div>
+          <figcaption><span class="p-cat">계기 · INSTRUMENT</span><span class="p-name">오실로스코프</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="cat-grid">
+        <div class="cat reveal"><h4>갑판</h4><p>Mooring Shackle · ROPE · 구명부환 · 팽창식구명조끼</p></div>
+        <div class="cat reveal d1"><h4>기관</h4><p>Detector combined C · Hoist · Oil Test kit</p></div>
+        <div class="cat reveal d2"><h4>보수</h4><p>경계구역설정라인 · 만능노즐 · 직선노즐</p></div>
+        <div class="cat reveal d3"><h4>보급</h4><p>당직사령완장 · 복사기 · 성판</p></div>
+        <div class="cat reveal"><h4>의무</h4><p>골절부목 · 의료용가위 · 해상용들것</p></div>
+        <div class="cat reveal d1"><h4>계기</h4><p>스펙트럼분석기 · 영상보호테스터기 · 오실로스코프</p></div>
+        <div class="cat reveal d2"><h4>전기</h4><p>오색등 · 작업등 · 히터</p></div>
+        <div class="cat reveal d3"><h4>전자</h4><p>마이크케이블 · 인두기 · 전화케이블</p></div>
+        <div class="cat reveal"><h4>내연</h4><p>마이크로미터 · 버니어캘리퍼스 · 줄자(측정용)</p></div>
+        <div class="cat reveal d1"><h4>수공구</h4><p>니퍼 · 검사망치 · 핀펀치</p></div>
+        <div class="cat reveal d2"><h4>조타</h4><p>Marine clock · 기류 · 분도기 · 콤파스</p></div>
+        <div class="cat reveal d3"><h4>항해</h4><p>경사계 1 · 경사계 2 · 육분의</p></div>
+      </div>
+      <p class="biz-note"><svg class="ico"><use href="#i-check"/></svg><span>위 사진은 신조선에 초도 공급되는 특수선 함수품의 일부 사진입니다. 품목에 따라 사양과 재고는 달라질 수 있으므로 문의해 주시기 바랍니다.</span></p>
+    </div>
+
+    <!-- Panel B -->
+    <div class="biz-panel" id="panel-operating" role="tabpanel" aria-labelledby="tab-operating">
+      <div class="biz-lead reveal">
+        <span class="biz-no">B</span>
+        <div>
+          <h3>운항선 선용품 공급</h3>
+          <p>부산항 접근성이 용이한 지리적 이점을 바탕으로 국내·외 운항 선박에 선용품을 공급합니다. 선박엔진 기부속부터 캐빈·갤리 스토어, 해도, 의약품, 안전장비, 해양 오일·화학품, 주·부식까지 폭넓게 대응합니다.</p>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <figure class="product reveal">
+          <div class="product-img"><img src="assets/products/cylinder_head.jpg" alt="실린더 헤드" loading="lazy"></div>
+          <figcaption><span class="p-cat">기부속 · ENGINE PARTS</span><span class="p-name">CYLINDER HEAD</span></figcaption>
+        </figure>
+        <figure class="product reveal d1">
+          <div class="product-img"><img src="assets/products/piston.jpg" alt="피스톤 크라운과 스커트" loading="lazy"></div>
+          <figcaption><span class="p-cat">기부속 · ENGINE PARTS</span><span class="p-name">PISTON CROWN &amp; SKIRT</span></figcaption>
+        </figure>
+        <figure class="product reveal d2">
+          <div class="product-img"><img src="assets/products/valve.jpg" alt="밸브와 밸브 시트" loading="lazy"></div>
+          <figcaption><span class="p-cat">기부속 · ENGINE PARTS</span><span class="p-name">VALVE &amp; SEATING</span></figcaption>
+        </figure>
+        <figure class="product reveal d3">
+          <div class="product-img"><img src="assets/products/galley.jpg" alt="캐빈·갤리 스토어 주방용품" loading="lazy"></div>
+          <figcaption><span class="p-cat">CABIN &amp; GALLEY STORES</span><span class="p-name">주방 · 거주구 용품</span></figcaption>
+        </figure>
+        <figure class="product reveal">
+          <div class="product-img"><img src="assets/products/deck_stores.jpg" alt="데크·엔진 스토어 부품" loading="lazy"></div>
+          <figcaption><span class="p-cat">DECK &amp; ENGINE STORES</span><span class="p-name">데크 · 기관 용품</span></figcaption>
+        </figure>
+        <figure class="product reveal d1">
+          <div class="product-img"><img src="assets/products/safety1.jpg" alt="안전장비" loading="lazy"></div>
+          <figcaption><span class="p-cat">SAFETY EQUIPMENT</span><span class="p-name">안전장비</span></figcaption>
+        </figure>
+        <figure class="product reveal d2">
+          <div class="product-img"><img src="assets/products/valves.jpg" alt="밸브와 파이프 피팅" loading="lazy"></div>
+          <figcaption><span class="p-cat">PIPE &amp; FITTING · VALVES</span><span class="p-name">배관 · 밸브 · 볼트/너트</span></figcaption>
+        </figure>
+        <figure class="product reveal d3">
+          <div class="product-img"><img src="assets/products/provisions.jpg" alt="주·부식 식료품" loading="lazy"></div>
+          <figcaption><span class="p-cat">PROVISIONS &amp; BONDED STORES</span><span class="p-name">주 · 부식</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="cat-grid">
+        <div class="cat reveal"><h4>기부속</h4><p>CYLINDER HEAD · CYLINDER HEAD2 · CYLINDER LINER &amp; VALVE GAGE &amp; CONNECTING ROD · GUIDE BUSH · PISTON CROWN &amp; SKIRT · VALVE &amp; SEATING</p></div>
+        <div class="cat reveal d1"><h4>Cabin &amp; galley stores</h4><p>거주구·주방 용품, 집기, 식기류</p></div>
+        <div class="cat reveal d2"><h4>Deck &amp; engine stores</h4><p>갑판·기관 소모품 및 공구</p></div>
+        <div class="cat reveal d3"><h4>Charts &amp; publications</h4><p>해도 및 간행물</p></div>
+        <div class="cat reveal"><h4>Medical</h4><p>의약품 및 의료 용품</p></div>
+        <div class="cat reveal d1"><h4>Stationery</h4><p>사무용품 및 문구류</p></div>
+        <div class="cat reveal d2"><h4>Marine Paint &amp; Paint equipment</h4><p>선박용 도료 및 도장 장비</p></div>
+        <div class="cat reveal d3"><h4>Safety equipment</h4><p>구명·소화·안전 장비</p></div>
+        <div class="cat reveal"><h4>Pipe &amp; Fitting, Valves, Screw/Nut</h4><p>배관, 피팅, 밸브, 스크루·너트</p></div>
+        <div class="cat reveal d1"><h4>Marine Oil &amp; Chemical</h4><p>선박용 오일 및 화학 제품</p></div>
+        <div class="cat reveal d2"><h4>Provisions &amp; Bonded Stores</h4><p>주·부식 및 기내 면세품</p></div>
+      </div>
+      <p class="biz-note"><svg class="ico"><use href="#i-check"/></svg><span>사진은 공급 품목의 예시입니다. 취급 품목 전체와 재고는 문의 시 확인해 드립니다.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARTNERS ===== -->
+<section id="partners" class="light">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="num">04</span>PARTNERS</span>
+      <h2>함께하는 <em>유관기관 · 파트너</em></h2>
+      <p>방산·조달·조선·항만·해양수산·연구기관까지. SAM CORPORATION이 연결되는 공식 기관과 파트너입니다.</p>
+    </div>
+    <div class="partner-grid">
+      <a class="partner reveal" href="http://www.dapa.go.kr/dapa/main.do" target="_blank" rel="noopener">
+        <span class="p-mono">DAPA</span><span class="p-name">방위사업청</span>
+        <span class="p-url">dapa.go.kr <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+      <a class="partner reveal d1" href="http://www.pps.go.kr/kor/index.do" target="_blank" rel="noopener">
+        <span class="p-mono">PPS</span><span class="p-name">조달청</span>
+        <span class="p-url">pps.go.kr <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+      <a class="partner reveal d2" href="http://www.stxons.com/service/kor/main.aspx" target="_blank" rel="noopener">
+        <span class="p-mono">STX</span><span class="p-name">STX조선해양</span>
+        <span class="p-url">stxons.com <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+      <a class="partner reveal d3" href="http://hp.sbc.or.kr/sbc/SH/MAP/SHMAP001M0.do" target="_blank" rel="noopener">
+        <span class="p-mono">SBC</span><span class="p-name">중소기업진흥공단</span>
+        <span class="p-url">sbc.or.kr <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+      <a class="partner reveal d4" href="https://www.kodit.co.kr/index.jsp" target="_blank" rel="noopener">
+        <span class="p-mono">KODIT</span><span class="p-name">신용보증기금</span>
+        <span class="p-url">kodit.co.kr <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+      <a class="partner reveal" href="http://research.donga.ac.kr/sites/research/index.do" target="_blank" rel="noopener">
+        <span class="p-mono">DONGA</span><span class="p-name">동아대학교</span>
+        <span class="p-url">donga.ac.kr <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+      <a class="partner reveal d1" href="http://www.customs.go.kr/kcshome/site/index.do?layoutSiteId=busan" target="_blank" rel="noopener">
+        <span class="p-mono">KCS</span><span class="p-name">부산본부세관</span>
+        <span class="p-url">customs.go.kr <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+      <a class="partner reveal d2" href="https://www.kita.net/" target="_blank" rel="noopener">
+        <span class="p-mono">KITA</span><span class="p-name">한국무역협회</span>
+        <span class="p-url">kita.net <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+      <a class="partner reveal d3" href="https://www.kitech.re.kr/main/" target="_blank" rel="noopener">
+        <span class="p-mono">KITECH</span><span class="p-name">한국생산기술연구원</span>
+        <span class="p-url">kitech.re.kr <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+      <a class="partner reveal d4" href="http://www.portbusan.go.kr/index.do" target="_blank" rel="noopener">
+        <span class="p-mono">PORT</span><span class="p-name">부산지방해양수산청</span>
+        <span class="p-url">portbusan.go.kr <svg class="ico"><use href="#i-ext"/></svg></span>
+      </a>
+    </div>
+    <p class="partner-note">각 기관의 명칭·로고 및 링크는 기존 SAM CORPORATION 홈페이지에 안내된 유관기관 배너를 기준으로 정리했습니다.</p>
+  </div>
+</section>
+
+<!-- ===== RECORD ===== -->
+<section id="record" class="dark record">
+  <div class="wrap">
+    <div class="record-grid">
+      <div class="record-intro reveal">
+        <div class="sec-head">
+          <span class="kicker"><span class="num">05</span>TRACK RECORD</span>
+          <h2>신조선 <em>주요 실적</em></h2>
+          <p>2015년부터 2018년까지 공개된 신조선 함수품 공급 실적입니다. 해양경비안전본부 함정에서 대한민국 해군 함정, 연구선까지 납품 범위를 넓혀 왔습니다.</p>
+        </div>
+        <div class="rec-summary">
+          <div><strong>07</strong><span>신조선 주요 실적</span></div>
+          <div><strong>2015–18</strong><span>납품 기간</span></div>
+        </div>
+      </div>
+      <div class="record-list reveal d1">
+        <article class="rec">
+          <span class="rec-year">2015.05</span>
+          <div class="rec-body">
+            <h3>해양경비안전본부 1005함 <span style="color:var(--steel-300);font-weight:600">(1000t)</span></h3>
+            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">특수선 함수품</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2015.11</span>
+          <div class="rec-body">
+            <h3>해양경비안전본부 3013함 <span style="color:var(--steel-300);font-weight:600">(3000t)</span></h3>
+            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">특수선 함수품</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2015.12</span>
+          <div class="rec-body">
+            <h3>해양경비안전본부 3015함 <span style="color:var(--steel-300);font-weight:600">(3000t)</span></h3>
+            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">특수선 함수품</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2016.05</span>
+          <div class="rec-body">
+            <h3>한국해양과학기술원 이사부호 <span style="color:var(--steel-300);font-weight:600">(5000t)</span></h3>
+            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">연구선</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2016.11</span>
+          <div class="rec-body">
+            <h3>대한민국해군 FFX BATCH-6 <span style="color:var(--steel-300);font-weight:600">(2300t)</span></h3>
+            <div class="rec-meta"><span class="tag">매출처 · STX조선해양</span><span class="tag tone">해군 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2017.12</span>
+          <div class="rec-body">
+            <h3>대한민국해군 검독수리-A17번함</h3>
+            <div class="rec-meta"><span class="tag">매출처 · 방위사업청</span><span class="tag tone">해군 함정</span></div>
+          </div>
+        </article>
+        <article class="rec">
+          <span class="rec-year">2018.08</span>
+          <div class="rec-body">
+            <h3>대한민국해군 방수훈련장비 및 소모품</h3>
+            <div class="rec-meta"><span class="tag">매출처 · 1함대 사령부</span><span class="tag tone">훈련장비 · 소모품</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="cap-grid">
+      <article class="cap reveal">
+        <span class="cap-ico"><svg class="ico"><use href="#i-gear"/></svg></span>
+        <h4>신조선 함수품<br>공급시스템 확립</h4>
+        <p>신조선에 대한 함수품 공급시스템을 확립해 안정적으로 공급합니다.</p>
+      </article>
+      <article class="cap reveal d1">
+        <span class="cap-ico"><svg class="ico"><use href="#i-layers"/></svg></span>
+        <h4>체계적인 재고관리</h4>
+        <p>체계적인 재고관리를 통한 원가 절감으로 고객께 더 나은 조건을 제시합니다.</p>
+      </article>
+      <article class="cap reveal d2">
+        <span class="cap-ico"><svg class="ico"><use href="#i-globe"/></svg></span>
+        <h4>직수입 · 생산자 직거래</h4>
+        <p>직수입 시스템과 생산자 직거래를 통해 가격경쟁력을 확보합니다.</p>
+      </article>
+      <article class="cap reveal d3">
+        <span class="cap-ico"><svg class="ico"><use href="#i-ship"/></svg></span>
+        <h4>부산항 인접 거점</h4>
+        <p>부산항 접근성이 용이해 국내·외 운항 선박 공급에 신속하게 대응합니다.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== AGENT ===== -->
+<section id="agent" class="light">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="num">06</span>GLOBAL AGENT</span>
+      <h2>덴마크 <em>DYNAMICA Ropes ApS</em> 국내 Agent</h2>
+      <p>가볍고 강한 로프를 찾는 국내 고객들에게 고품질의 다이니마 로프를 공급합니다.</p>
+    </div>
+
+    <div class="agent-grid">
+      <div class="agent-copy reveal">
+        <div class="agent-brand">
+          <span class="agent-logo-txt">DYNAMICA<em>ROPES APS · DENMARK</em></span>
+          <span class="badge-agent"><svg class="ico"><use href="#i-globe"/></svg>국내 Agent</span>
+        </div>
+        <p>SAM CORPORATION은 <strong>DYNAMICA Ropes의 국내 Agent</strong>로서 가볍고 강한 로프를 찾는 국내 고객들에게 고품질의 다이니마 로프를 제공하고 있습니다.</p>
+        <p style="margin-top:12px">다이니마 섬유는 현존하는 가장 강한 섬유이며, DYNAMICA Ropes에서 생산된 로프의 강도는 같은 치수 스틸와이어의 강도보다 훨씬 높을 뿐만 아니라 <strong>7~10배 가볍다</strong>는 장점도 가지고 있습니다.</p>
+
+        <div class="adv-title">다이니마로프의 주요 장점</div>
+        <div class="adv-list">
+          <div class="adv"><svg class="ico"><use href="#i-check"/></svg>내마모성이 뛰어나다</div>
+          <div class="adv"><svg class="ico"><use href="#i-check"/></svg>방수력이 탁월하다</div>
+          <div class="adv"><svg class="ico"><use href="#i-check"/></svg>UV광선에 대한 안정성</div>
+          <div class="adv"><svg class="ico"><use href="#i-check"/></svg>화학물질에 대한 강한 저항성</div>
+          <div class="adv"><svg class="ico"><use href="#i-check"/></svg>부양성이 좋다</div>
+          <div class="adv"><svg class="ico"><use href="#i-check"/></svg>스틸와이어 대비 7~10배 가벼움</div>
+        </div>
+
+        <div class="rope-products">
+          <div class="rope-prod">
+            <img src="assets/products/rope_sk78.jpg" alt="DYNAMICA SK78 다이니마 로프" loading="lazy">
+            <span>DYNAMICA SK78</span>
+          </div>
+          <div class="rope-prod">
+            <img src="assets/products/rope_superior.jpg" alt="DYNAMICA SUPERIOR 다이니마 로프" loading="lazy">
+            <span>DYNAMICA SUPERIOR</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="agent-visual reveal d1">
+        <figure class="rope-main">
+          <img src="assets/products/rope_coil.jpg" alt="다이니마 로프 코일" loading="lazy">
+        </figure>
+        <div class="rope-badge">
+          <strong>현존하는 가장 강한 섬유, 다이니마</strong>
+          <span>같은 치수 스틸와이어보다 훨씬 높은 강도와 7~10배 가벼운 무게를 동시에.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="app-block">
+      <div class="app-head reveal">
+        <h3>다이니마로프의 적용사례</h3>
+      </div>
+      <div class="app-tags reveal">
+        <span class="app-tag">Mooring and Towing</span>
+        <span class="app-tag">Heavy Lifting Offshore</span>
+        <span class="app-tag">Heavy Lifting Onshore</span>
+        <span class="app-tag">Permanent Mooring</span>
+        <span class="app-tag">Anchor systems</span>
+        <span class="app-tag">Deepwater Operations and Installation</span>
+        <span class="app-tag">4x4WD</span>
+        <span class="app-tag">Winch ropes for several purposes Offshore and Onshore</span>
+      </div>
+      <div class="app-photos">
+        <figure class="app-photo reveal">
+          <img src="assets/products/agent_deck.jpg" alt="선박 갑판의 계류 윈치와 로프" loading="lazy">
+          <figcaption>Mooring &amp; Towing</figcaption>
+        </figure>
+        <figure class="app-photo reveal d1">
+          <img src="assets/products/agent_bow.jpg" alt="부두에 계류된 선박의 선수" loading="lazy">
+          <figcaption>Permanent Mooring · Anchor systems</figcaption>
+        </figure>
+        <figure class="app-photo reveal d2">
+          <img src="assets/products/agent_winch.jpg" alt="윈치에 감긴 다이니마 로프" loading="lazy">
+          <figcaption>Winch ropes · Heavy Lifting</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="agent-cta reveal">
+      <p>다이니마로프에 관심이 있으시다면, 언제든지 연락 바랍니다.<span>대표전화 051-205-3690 · 이메일 samcorporation11@gmail.com</span></p>
+      <a href="#contact" class="btn btn-primary" data-cta-category="agent">다이니마로프 문의하기 <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="dark contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker"><span class="num">07</span>CONTACT</span>
+      <h2>고객문의 · <em>오시는 길</em></h2>
+      <p>특수선 함수품, 선용품, 선박기자재, 선박엔진부품 그리고 DYNAMICA 다이니마로프까지. 궁금한 점을 남겨 주시면 확인 후 연락드리겠습니다.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="info-row">
+          <span class="lbl">주소</span>
+          <span class="val">부산광역시 사하구 장림로 78-9</span>
+          <button class="icon-btn" type="button" data-copy="부산광역시 사하구 장림로 78-9" aria-label="주소 복사" title="주소 복사"><svg class="ico"><use href="#i-copy"/></svg></button>
+        </div>
+        <div class="info-row">
+          <span class="lbl">대표전화</span>
+          <span class="val"><a href="tel:+82512053690">051-205-3690</a><small>Tel : +82-51-205-3690</small></span>
+          <button class="icon-btn" type="button" data-copy="051-205-3690" aria-label="전화번호 복사" title="전화번호 복사"><svg class="ico"><use href="#i-copy"/></svg></button>
+        </div>
+        <div class="info-row">
+          <span class="lbl">팩스</span>
+          <span class="val">051-207-0369<small>Fax : +82-51-207-0369</small></span>
+          <button class="icon-btn" type="button" data-copy="051-207-0369" aria-label="팩스번호 복사" title="팩스번호 복사"><svg class="ico"><use href="#i-copy"/></svg></button>
+        </div>
+        <div class="info-row">
+          <span class="lbl">E-MAIL</span>
+          <span class="val"><a href="mailto:samcorporation11@gmail.com">samcorporation11@gmail.com</a></span>
+          <button class="icon-btn" type="button" data-copy="samcorporation11@gmail.com" aria-label="이메일 복사" title="이메일 복사"><svg class="ico"><use href="#i-copy"/></svg></button>
+        </div>
+
+        <div class="fact-grid">
+          <div class="fact"><span>대표</span><strong>송샘</strong></div>
+          <div class="fact"><span>사업자등록번호</span><strong>607-19-96084</strong></div>
+          <div class="fact"><span>업태</span><strong>도매, 제조업</strong></div>
+        </div>
+
+        <div class="contact-actions">
+          <a href="tel:+82512053690" class="btn btn-primary btn-sm"><svg class="ico"><use href="#i-phone"/></svg>전화하기</a>
+          <a href="mailto:samcorporation11@gmail.com" class="btn btn-ghost btn-sm"><svg class="ico"><use href="#i-mail"/></svg>이메일 보내기</a>
+        </div>
+      </div>
+
+      <div class="form-card reveal d1">
+        <h3>온라인 문의</h3>
+        <p class="fc-sub">아래 내용을 작성해 주시면 메일 앱으로 문의 내용을 전달합니다.</p>
+        <form id="inquiryForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fName">성함 <span class="req">*</span></label>
+              <input id="fName" name="name" type="text" autocomplete="name" placeholder="성함을 입력해 주세요" required>
+            </div>
+            <div class="field">
+              <label for="fCompany">회사명 / 소속</label>
+              <input id="fCompany" name="company" type="text" autocomplete="organization" placeholder="회사명 또는 소속">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="fPhone">연락처 <span class="req">*</span></label>
+              <input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="예) 010-0000-0000" required>
+            </div>
+            <div class="field">
+              <label for="fEmail">이메일</label>
+              <input id="fEmail" name="email" type="email" autocomplete="email" placeholder="name@company.com">
+            </div>
+          </div>
+          <div class="field">
+            <label for="fCategory">문의 분야 <span class="req">*</span></label>
+            <select id="fCategory" name="category" required>
+              <option value="">문의 분야를 선택해 주세요</option>
+              <option value="special">특수선 함수품 공급(초도)</option>
+              <option value="operating">운항선 선용품 공급</option>
+              <option value="parts">선박기자재 · 선박엔진부품</option>
+              <option value="agent">AGENT · DYNAMICA 다이니마로프</option>
+              <option value="etc">기타 문의</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fMessage">문의 내용 <span class="req">*</span></label>
+            <textarea id="fMessage" name="message" placeholder="품목, 수량, 납기 등 문의 내용을 적어 주세요" required></textarea>
+          </div>
+          <label class="check-row" for="fAgree">
+            <input id="fAgree" name="agree" type="checkbox" required>
+            <span>문의 응대를 위해 입력하신 성함·연락처·이메일이 SAM CORPORATION에 전달되는 것에 동의합니다.</span>
+          </label>
+          <button type="submit" class="btn btn-primary" style="width:100%">문의 보내기 <svg class="ico"><use href="#i-arrow"/></svg></button>
+          <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
+          <p class="form-privacy">이 페이지는 홈페이지 리빌딩 시안으로, 별도 서버에 문의 내용을 저장하지 않습니다. 제출 시 작성한 내용이 메일 앱으로 열립니다.</p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Location -->
+    <div class="location-card reveal" id="location">
+      <div class="map-art" aria-hidden="true">
+        <svg viewBox="0 0 700 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="부산광역시 사하구 장림로 78-9 약도">
+          <defs>
+            <pattern id="mapGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+              <path d="M44 0H0V44" fill="none" stroke="rgba(255,255,255,.055)" stroke-width="1"/>
+            </pattern>
+            <radialGradient id="pinGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#5aa3df" stop-opacity=".55"/>
+              <stop offset="100%" stop-color="#5aa3df" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="700" height="420" fill="#0b2440"/>
+          <rect width="700" height="420" fill="url(#mapGrid)"/>
+          <!-- sea / river -->
+          <path d="M430 420 C470 350 560 330 700 300 L700 420 Z" fill="#123d69" opacity=".75"/>
+          <path d="M0 360 C120 350 210 380 330 420 L0 420 Z" fill="#123d69" opacity=".55"/>
+          <!-- city blocks -->
+          <g fill="rgba(90,163,223,.07)" stroke="rgba(90,163,223,.2)" stroke-width="1.5">
+            <rect x="42" y="60" width="120" height="76" rx="8"/>
+            <rect x="186" y="48" width="136" height="86" rx="8"/>
+            <rect x="350" y="58" width="108" height="70" rx="8"/>
+            <rect x="486" y="42" width="150" height="94" rx="8"/>
+            <rect x="60" y="198" width="132" height="72" rx="8"/>
+            <rect x="226" y="292" width="134" height="72" rx="8"/>
+            <rect x="520" y="196" width="124" height="64" rx="8"/>
+          </g>
+          <!-- roads -->
+          <g fill="none" stroke-linecap="round">
+            <path d="M-20 250 C150 246 330 232 520 200 C600 186 660 176 720 168" stroke="#173f6b" stroke-width="26"/>
+            <path d="M-20 250 C150 246 330 232 520 200 C600 186 660 176 720 168" stroke="rgba(255,255,255,.22)" stroke-width="2" stroke-dasharray="14 12"/>
+            <path d="M250 -20 C262 110 280 230 300 440" stroke="#163b63" stroke-width="20"/>
+            <path d="M250 -20 C262 110 280 230 300 440" stroke="rgba(255,255,255,.16)" stroke-width="1.6" stroke-dasharray="12 12"/>
+            <path d="M40 110 C180 120 420 120 720 110" stroke="#13355b" stroke-width="14"/>
+            <path d="M90 230 C96 300 110 360 132 420" stroke="#13355b" stroke-width="12"/>
+          </g>
+          <!-- labels -->
+          <g font-family="Pretendard, sans-serif" fill="rgba(200,225,250,.62)" font-size="13">
+            <text x="486" y="150">부산항 방면</text>
+            <text x="300" y="372">장림동</text>
+            <text x="46" y="86">장림로 78-9</text>
+            <text x="116" y="276" transform="rotate(-4 116 276)">장림로</text>
+            <text x="88" y="210" transform="rotate(84 88 210)">낙동대로</text>
+          </g>
+          <!-- pin -->
+          <circle cx="374" cy="226" r="76" fill="url(#pinGlow)">
+            <animate attributeName="r" values="58;82;58" dur="3.2s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values=".9;.35;.9" dur="3.2s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="374" cy="226" r="22" fill="none" stroke="#5aa3df" stroke-width="1.5" opacity=".6">
+            <animate attributeName="r" values="16;42" dur="2.6s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values=".8;0" dur="2.6s" repeatCount="indefinite"/>
+          </circle>
+          <g transform="translate(374 226)">
+            <path d="M0 -30 C-16 -30 -27 -18 -27 -4 C-27 14 0 34 0 34 C0 34 27 14 27 -4 C27 -18 16 -30 0 -30 Z" fill="#5aa3df" stroke="#eaf5ff" stroke-width="2.5"/>
+            <circle cx="0" cy="-5" r="8.5" fill="#0A192F"/>
+          </g>
+        </svg>
+      </div>
+      <div class="addr-box">
+        <span class="ab-kicker">LOCATION</span>
+        <h3>오시는 길</h3>
+        <p class="road">부산광역시 사하구 장림로 78-9</p>
+        <p class="en">78-9, Jangnim-ro, Saha-gu, Busan, Republic of Korea</p>
+        <div class="ab-actions">
+          <a class="btn btn-primary btn-sm" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%82%AC%ED%95%98%EA%B5%AC%20%EC%9E%A5%EB%A6%BC%EB%A1%9C%2078-9" target="_blank" rel="noopener">네이버 지도에서 보기 <svg class="ico"><use href="#i-ext"/></svg></a>
+          <button class="btn btn-ghost btn-sm" type="button" data-copy="부산광역시 사하구 장림로 78-9">주소 복사 <svg class="ico"><use href="#i-copy"/></svg></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="notice-strip reveal" id="notice">
+      <span class="ntag">NOTICE</span>
+      <strong>SAM CORPORATION</strong>
+      <span class="ndate">2019.01.19 · 작성자 songsam1217 · 조회 198</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo_white.png" alt="SAM CORPORATION">
+        <p>특수선 함수품 · 선용품 · 선박기자재 · 선박엔진부품</p>
+      </div>
+      <nav class="footer-nav" aria-label="푸터 메뉴">
+        <a href="#company">기업정보</a>
+        <a href="#business">사업분야</a>
+        <a href="#record">회사실적</a>
+        <a href="#agent">AGENT</a>
+        <a href="#contact">고객센터</a>
+        <a href="#location">오시는 길</a>
+      </nav>
+    </div>
+    <div class="footer-info">
+      <div>
+        <strong>부산광역시 사하구 장림로 78-9</strong> | 대표 : 송샘 | 사업자등록번호 : 607-19-96084 | 업태 : 도매, 제조업<br>
+        TEL : 051-205-3690 | FAX : 051-207-0369 | E-mail : <a href="mailto:samcorporation11@gmail.com">samcorporation11@gmail.com</a>
+      </div>
+      <div class="fi-right">© SAM CORPORATION. ALL RIGHTS RESERVED.</div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="맨 위로"><svg class="ico"><use href="#i-up"/></svg></button>
+
+<script>
+(function(){
+  'use strict';
+  var doc = document, body = doc.body;
+  var header = doc.getElementById('siteHeader');
+  var btnMenu = doc.getElementById('btnMenu');
+  var nav = doc.getElementById('siteNav');
+  var toTop = doc.getElementById('toTop');
+  var isMobile = function(){ return window.matchMedia('(max-width:1024px)').matches; };
+
+  /* header / back to top */
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    header.classList.toggle('is-scrolled', y > 30);
+    toTop.classList.toggle('show', y > 640);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* mobile menu */
+  function closeMenu(){
+    body.classList.remove('menu-open');
+    btnMenu.setAttribute('aria-expanded','false');
+    btnMenu.setAttribute('aria-label','메뉴 열기');
+    doc.querySelectorAll('.nav-list > li.open').forEach(function(li){ li.classList.remove('open'); });
+  }
+  btnMenu.addEventListener('click', function(){
+    var open = body.classList.toggle('menu-open');
+    btnMenu.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btnMenu.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+  });
+  doc.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeMenu(); });
+
+  /* dropdown toggle: mobile accordion / desktop scroll */
+  doc.querySelectorAll('.drop-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      var li = btn.parentElement;
+      if(isMobile()){
+        var wasOpen = li.classList.contains('open');
+        doc.querySelectorAll('.nav-list > li.open').forEach(function(x){ x.classList.remove('open'); x.querySelector('.drop-toggle') && x.querySelector('.drop-toggle').setAttribute('aria-expanded','false'); });
+        if(!wasOpen){ li.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
+        else { btn.setAttribute('aria-expanded','false'); }
+      } else {
+        var target = doc.querySelector(btn.getAttribute('data-target'));
+        if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+  });
+
+  /* nav links close mobile menu + optional tab */
+  doc.querySelectorAll('#siteNav a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(a.dataset.tabLink){ activateTab(a.dataset.tabLink); }
+      closeMenu();
+    });
+  });
+
+  /* tabs */
+  var tabs = Array.prototype.slice.call(doc.querySelectorAll('.tab'));
+  function activateTab(name){
+    tabs.forEach(function(t){
+      var on = t.dataset.tab === name;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    doc.querySelectorAll('.biz-panel').forEach(function(p){
+      p.classList.toggle('active', p.id === 'panel-' + name);
+    });
+    doc.querySelectorAll('#panel-' + name + ' .reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ activateTab(t.dataset.tab); });
+    t.addEventListener('keydown', function(e){
+      var k = e.key, n = null;
+      if(k === 'ArrowRight') n = (i + 1) % tabs.length;
+      if(k === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
+      if(n !== null){ e.preventDefault(); tabs[n].focus(); activateTab(tabs[n].dataset.tab); }
+    });
+  });
+
+  /* reveal on scroll */
+  var reveals = doc.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* counters */
+  var counters = doc.querySelectorAll('[data-count]');
+  function runCount(el){
+    var end = parseInt(el.dataset.count, 10);
+    var start = end > 1000 ? end - 26 : 0;
+    var dur = 1300, t0 = null;
+    function step(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = String(Math.round(start + (end - start) * eased));
+      if(p < 1) requestAnimationFrame(step);
+      else el.textContent = String(end);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ runCount(en.target); cio.unobserve(en.target); } });
+    }, {threshold:0.5});
+    counters.forEach(function(el){ cio.observe(el); });
+  }
+
+  /* active nav */
+  var sections = ['company','business','record','agent','contact'];
+  if('IntersectionObserver' in window){
+    var sio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          doc.querySelectorAll('.nav-list > li').forEach(function(li){
+            var link = li.querySelector(':scope > .nav-link');
+            if(!link) return;
+            link.classList.toggle('active', li.dataset.section === en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){ var s = doc.getElementById(id); if(s) sio.observe(s); });
+  }
+
+  /* copy to clipboard + toast */
+  var toast = doc.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  function copyText(text){
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(text).then(function(){ showToast('복사했습니다: ' + text); }, fallback);
+    } else { fallback(); }
+    function fallback(){
+      var ta = doc.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly','');
+      ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      doc.body.appendChild(ta); ta.select();
+      try { doc.execCommand('copy'); showToast('복사했습니다: ' + text); }
+      catch(e){ showToast('복사에 실패했습니다. 직접 선택해 주세요.'); }
+      doc.body.removeChild(ta);
+    }
+  }
+  doc.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click', function(){ copyText(b.dataset.copy); });
+  });
+
+  /* CTA category preselect */
+  doc.querySelectorAll('[data-cta-category]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var cat = doc.getElementById('fCategory');
+      if(cat){ cat.value = a.dataset.ctaCategory; }
+    });
+  });
+
+  /* inquiry form */
+  var form = doc.getElementById('inquiryForm');
+  var note = doc.getElementById('formNote');
+  var categories = {
+    special:'특수선 함수품 공급(초도)', operating:'운항선 선용품 공급', parts:'선박기자재 · 선박엔진부품', agent:'AGENT · DYNAMICA 다이니마로프', etc:'기타 문의'
+  };
+  function setErr(input, on){
+    var f = input.closest('.field'); if(f) f.classList.toggle('err', on);
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = doc.getElementById('fName'), phone = doc.getElementById('fPhone'), email = doc.getElementById('fEmail'),
+        cat = doc.getElementById('fCategory'), msg = doc.getElementById('fMessage'), agree = doc.getElementById('fAgree');
+    var bad = [];
+    [name, phone, cat, msg].forEach(function(el){ var empty = !el.value.trim(); setErr(el, empty); if(empty) bad.push(el); });
+    if(email.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){ setErr(email, true); bad.push(email); } else { setErr(email, false); }
+    note.classList.remove('err','show');
+    if(bad.length || !agree.checked){
+      note.textContent = !agree.checked && !bad.length ? '문의 응대를 위한 정보 전달 동의에 체크해 주세요.' : '필수 항목을 모두 입력해 주세요.';
+      note.classList.add('err','show');
+      if(bad.length) bad[0].focus();
+      return;
+    }
+    var company = doc.getElementById('fCompany').value.trim();
+    var subject = '[홈페이지 문의] ' + (categories[cat.value] || cat.value) + ' - ' + name.value.trim();
+    var lines = [
+      '성함: ' + name.value.trim(),
+      '회사명/소속: ' + (company || '-'),
+      '연락처: ' + phone.value.trim(),
+      '이메일: ' + (email.value.trim() || '-'),
+      '문의 분야: ' + (categories[cat.value] || cat.value),
+      '',
+      '문의 내용:',
+      msg.value.trim()
+    ];
+    var href = 'mailto:samcorporation11@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+    note.innerHTML = '문의 내용이 준비되었습니다. 메일 앱이 열리지 않으면 <strong>samcorporation11@gmail.com</strong>으로 직접 보내 주세요. <button type="button" class="linkish" id="copyInquiry" style="border:0;background:none;color:#1e5f9e;font-weight:700;text-decoration:underline;cursor:pointer;padding:0;margin-left:4px">내용 복사</button>';
+    note.classList.remove('err'); note.classList.add('show');
+    var ci = doc.getElementById('copyInquiry');
+    if(ci) ci.addEventListener('click', function(){ copyText(subject + '\n' + lines.join('\n')); });
+    window.location.href = href;
+  });
+  ['fName','fPhone','fEmail','fCategory','fMessage'].forEach(function(id){
+    var el = doc.getElementById(id);
+    el.addEventListener('input', function(){ setErr(el, false); });
+  });
+})();
+</script>
+</body>
+</html>

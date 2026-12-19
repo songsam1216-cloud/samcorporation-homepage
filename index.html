@@ -178,12 +178,10 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
 .mt em{display:block;font-style:normal;font-size:12.5px;font-weight:500;color:var(--muted);margin-top:2px}
 
 /* CEO card */
-.ceo-card{margin-top:clamp(44px,5vw,72px);background:linear-gradient(135deg,#f4f8fc,#eaf1f9);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,3vw,40px);display:grid;grid-template-columns:250px 1fr;gap:clamp(24px,3vw,44px);align-items:center;position:relative;overflow:hidden}
+.ceo-card{margin-top:clamp(44px,5vw,72px);background:linear-gradient(135deg,#f4f8fc,#eaf1f9);border:1px solid var(--line);border-radius:26px;padding:clamp(28px,3.4vw,48px) clamp(24px,3.4vw,52px);display:grid;grid-template-columns:1fr;position:relative;overflow:hidden}
 .ceo-card::before{content:'“';position:absolute;right:26px;top:-10px;font-family:Georgia,serif;font-size:190px;line-height:1;color:rgba(47,127,196,.09);pointer-events:none}
-.ceo-photo{border-radius:18px;overflow:hidden;aspect-ratio:1/1;background:#fff;border:1px solid var(--line)}
-.ceo-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.ceo-body blockquote{font-size:clamp(17px,1.7vw,22px);line-height:1.68;font-weight:700;color:var(--navy-900);letter-spacing:-.02em}
-.ceo-body p{font-size:14.5px;line-height:1.8;color:#4a5d74;margin-top:12px}
+.ceo-body blockquote{max-width:60ch;font-size:clamp(17px,1.7vw,22px);line-height:1.68;font-weight:700;color:var(--navy-900);letter-spacing:-.02em}
+.ceo-body p{max-width:70ch;font-size:14.5px;line-height:1.8;color:#4a5d74;margin-top:12px}
 .ceo-sign{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:14px;color:var(--muted)}
 .ceo-sign strong{font-size:16px;color:var(--navy-900);font-weight:800}
 .ceo-sign .seal{font-family:var(--display);color:var(--steel-600);border:1px solid rgba(47,127,196,.4);border-radius:8px;padding:3px 10px;font-size:13px;letter-spacing:.1em}
@@ -422,7 +420,6 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
   .hero-tag{display:none}
   .company-grid{grid-template-columns:1fr;gap:40px}
   .company-visual{max-width:640px}
-  .ceo-card{grid-template-columns:200px 1fr}
   .vision-top{grid-template-columns:1fr;gap:24px;align-items:start}
   .record-grid{grid-template-columns:1fr;gap:34px}
   .record-intro{position:static}
@@ -470,8 +467,7 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
   .partner-grid{grid-template-columns:1fr 1fr;gap:10px}
   .partner{padding:18px 16px 14px;min-height:136px}
   .p-name{font-size:14px}
-  .ceo-card{grid-template-columns:1fr;padding:24px 20px}
-  .ceo-photo{max-width:180px}
+  .ceo-card{padding:24px 20px}
   .company-badge{left:12px;padding:14px 16px;gap:12px}
   .company-badge .cb-num{font-size:30px;padding-right:12px}
   .mt{grid-template-columns:96px 1fr}
@@ -691,9 +687,6 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
     </div>
 
     <div class="ceo-card reveal" id="ceo">
-      <figure class="ceo-photo">
-        <img src="assets/ceo.jpg" alt="SAM CORPORATION 대표 송샘" loading="lazy">
-      </figure>
       <div class="ceo-body">
         <blockquote>“오늘날의 SAM CORPORATION이 있기까지는 고객님들의 절대적인 지지와 성원이 있었다는 것을 잊지 않고, 최상의 솔루션을 제공하기 위해 최선을 다할 것을 약속합니다.”</blockquote>
         <p>2014년 특수선 함수품 및 선용품 공급으로 사업을 재편한 이후, 신조선에 대한 함수품 공급시스템 확립과 체계적인 재고관리를 통한 원가 절감으로 고객께 보답하고 있습니다.</p>

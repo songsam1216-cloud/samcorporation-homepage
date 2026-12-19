@@ -320,6 +320,13 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
 .agent-cta::after{content:'';position:absolute;right:-40px;top:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(90,163,223,.35),transparent 70%);pointer-events:none}
 .agent-cta p{font-size:clamp(17px,1.9vw,23px);font-weight:700;letter-spacing:-.02em;position:relative;z-index:1}
 .agent-cta span{display:block;margin-top:5px;font-size:13.5px;font-weight:400;color:rgba(221,235,250,.68)}
+.agent-mrt{margin-top:clamp(56px,6vw,84px);padding-top:clamp(48px,5vw,72px);border-top:1px solid var(--line)}
+.agent-logo-img{display:block;height:46px;width:auto;max-width:100%}
+.mrt-main{aspect-ratio:4/3}
+.agent-link{margin-top:16px;font-size:13.5px;font-weight:700}
+.agent-link a{display:inline-flex;align-items:center;gap:6px;color:var(--steel-600);transition:color .2s}
+.agent-link a:hover{color:var(--navy-900)}
+.agent-link .ico{width:14px;height:14px}
 
 /* ===== Contact ===== */
 .contact{background:radial-gradient(900px 460px at 8% 4%,#12345e 0%,rgba(18,52,94,0) 60%),var(--navy-900);overflow:hidden}
@@ -633,7 +640,7 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
           </div>
           <div class="stat">
             <span class="stat-num stat-word">AGENT</span>
-            <span class="stat-label">DYNAMICA Ropes ApS<br>국내 Agent</span>
+            <span class="stat-label">DYNAMICA · Marine Rescue Technologies<br>국내 Agent</span>
           </div>
       </div>
     </div>
@@ -1121,8 +1128,8 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker"><span class="num">06</span>GLOBAL AGENT</span>
-      <h2>덴마크 <em>DYNAMICA Ropes ApS</em> 국내 Agent</h2>
-      <p>가볍고 강한 로프를 찾는 국내 고객들에게 고품질의 다이니마 로프를 공급합니다.</p>
+      <h2>해외 제조사 <em>국내 Agent</em></h2>
+      <p>덴마크 DYNAMICA Ropes의 다이니마 로프와 미국 Marine Rescue Technologies의 해상 인명구조장비를 국내 고객께 공급합니다.</p>
     </div>
 
     <div class="agent-grid">
@@ -1197,9 +1204,55 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
       </div>
     </div>
 
+
+    <div class="agent-mrt" id="agent-mrt">
+      <div class="agent-grid">
+        <div class="agent-copy reveal">
+          <div class="agent-brand">
+            <img class="agent-logo-img" src="assets/mrt_logo.png" alt="Marine Rescue Technologies (MRT) 로고" loading="lazy">
+            <span class="badge-agent"><svg class="ico"><use href="#i-globe"/></svg>국내 Agent</span>
+          </div>
+          <p>SAM CORPORATION은 미국 플로리다의 <strong>Marine Rescue Technologies Inc.(MRT)</strong> 국내 Agent로서, 해상 인명구조(MOB, Man Overboard) 회수 장비와 조난 위치발신 장치를 공급합니다.</p>
+          <p style="margin-top:12px">MRT는 플로리다주 세바스티안에 자리한 가족 경영 기업으로 25년 넘게 해상 안전 장비를 공급해 왔습니다. <strong>Markus MOB Scramble-net</strong>은 입수자가 직접 올라오거나 선내에서 인양할 수 있도록 돕는 인명구조 그물입니다.</p>
+
+          <div class="adv-title">Markus MOB Scramble-net의 주요 특징</div>
+          <div class="adv-list">
+            <div class="adv"><svg class="ico"><use href="#i-check"/></svg>다수 인원 동시 자가 승선(3~6명)</div>
+            <div class="adv"><svg class="ico"><use href="#i-check"/></svg>의식불명자 수평 자세 인양</div>
+            <div class="adv"><svg class="ico"><use href="#i-check"/></svg>SOLAS III/17-1 기준 준수</div>
+            <div class="adv"><svg class="ico"><use href="#i-check"/></svg>LR Type Approval 인증</div>
+            <div class="adv"><svg class="ico"><use href="#i-check"/></svg>별도 연간 정비 불필요</div>
+            <div class="adv"><svg class="ico"><use href="#i-check"/></svg>경량 고강도 폴리에스터 웨빙</div>
+          </div>
+
+          <div class="rope-products">
+            <div class="rope-prod">
+              <img src="assets/products/mrt_climb.jpg" alt="Markus MOB Scramble-net으로 여러 명이 동시에 승선하는 모습" loading="lazy">
+              <span>MARKUS MOB SCRAMBLE-NET</span>
+            </div>
+            <div class="rope-prod">
+              <img src="assets/products/mrt_rescue.jpg" alt="함정 옆 Markus MOB Scramble-net으로 입수자를 인양하는 모습" loading="lazy">
+              <span>MOB RECOVERY SYSTEM</span>
+            </div>
+          </div>
+          <p class="agent-link"><a href="https://marinerescuetechnologies.com/" target="_blank" rel="noopener">Marine Rescue Technologies 공식 홈페이지 <svg class="ico"><use href="#i-ext"/></svg></a></p>
+        </div>
+
+        <div class="agent-visual reveal d1">
+          <figure class="rope-main mrt-main">
+            <img src="assets/mrt_scramble_net.jpg" alt="Markus MOB Scramble-net을 이용한 해상 인명구조 훈련" loading="lazy">
+          </figure>
+          <div class="rope-badge">
+            <strong>Markus MOB Scramble-net</strong>
+            <span>SCN10-500R · 폭 200cm × 길이 500cm. 다수 인원의 동시 승선과 파버클 인양을 모두 지원합니다.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="agent-cta reveal">
-      <p>다이니마로프에 관심이 있으시다면, 언제든지 연락 바랍니다.<span>대표전화 051-205-3690 · 이메일 samcorporation11@gmail.com</span></p>
-      <a href="#contact" class="btn btn-primary" data-cta-category="agent">다이니마로프 문의하기 <svg class="ico"><use href="#i-arrow"/></svg></a>
+      <p>다이니마로프와 해상 인명구조장비에 관심이 있으시다면, 언제든지 연락 바랍니다.<span>대표전화 051-205-3690 · 이메일 samcorporation11@gmail.com</span></p>
+      <a href="#contact" class="btn btn-primary" data-cta-category="agent">AGENT 제품 문의하기 <svg class="ico"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -1210,7 +1263,7 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
     <div class="sec-head reveal">
       <span class="kicker"><span class="num">07</span>CONTACT</span>
       <h2>고객문의 · <em>오시는 길</em></h2>
-      <p>특수선 함수품, 선용품, 선박기자재, 선박엔진부품 그리고 DYNAMICA 다이니마로프까지. 궁금한 점을 남겨 주시면 확인 후 연락드리겠습니다.</p>
+      <p>특수선 함수품, 선용품, 선박기자재, 선박엔진부품 그리고 DYNAMICA 다이니마로프·Marine Rescue Technologies 인명구조장비까지. 궁금한 점을 남겨 주시면 확인 후 연락드리겠습니다.</p>
     </div>
 
     <div class="contact-grid">
@@ -1279,7 +1332,7 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
               <option value="special">특수선 함수품 공급(초도)</option>
               <option value="operating">운항선 선용품 공급</option>
               <option value="parts">선박기자재 · 선박엔진부품</option>
-              <option value="agent">AGENT · DYNAMICA 다이니마로프</option>
+              <option value="agent">AGENT · 다이니마로프 · MOB 인명구조장비</option>
               <option value="etc">기타 문의</option>
             </select>
           </div>
@@ -1600,7 +1653,7 @@ section{position:relative;padding:clamp(76px,9vw,128px) 0;scroll-margin-top:70px
   var form = doc.getElementById('inquiryForm');
   var note = doc.getElementById('formNote');
   var categories = {
-    special:'특수선 함수품 공급(초도)', operating:'운항선 선용품 공급', parts:'선박기자재 · 선박엔진부품', agent:'AGENT · DYNAMICA 다이니마로프', etc:'기타 문의'
+    special:'특수선 함수품 공급(초도)', operating:'운항선 선용품 공급', parts:'선박기자재 · 선박엔진부품', agent:'AGENT · 다이니마로프 · MOB 인명구조장비', etc:'기타 문의'
   };
   function setErr(input, on){
     var f = input.closest('.field'); if(f) f.classList.toggle('err', on);
